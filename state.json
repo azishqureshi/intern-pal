@@ -11490,8 +11490,8 @@
         "https://jobright.ai/jobs/info/6aecd39c3a3fa7f03ea898c3"
       ],
       "signatures": [],
-      "status": "seen",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
