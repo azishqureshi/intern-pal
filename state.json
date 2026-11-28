@@ -21201,6 +21201,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "cn",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b0b16330dcf7f64923b7fd4"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
