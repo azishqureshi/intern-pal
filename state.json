@@ -11589,8 +11589,8 @@
         "https://jobright.ai/jobs/info/6ad114ec3d3a5aa909b377fe"
       ],
       "signatures": [],
-      "status": "seen",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
