@@ -17124,8 +17124,8 @@
         "https://jobright.ai/jobs/info/6a92cb20c12c90443efca4ed"
       ],
       "signatures": [],
-      "status": "seen",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
@@ -17137,8 +17137,8 @@
         "https://jobright.ai/jobs/info/6a92cb1bd18f75674827c40d"
       ],
       "signatures": [],
-      "status": "seen",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
