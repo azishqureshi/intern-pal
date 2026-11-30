@@ -21616,6 +21616,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "zynga",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b0dba894ecd54c2a7eca439"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
