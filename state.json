@@ -21811,6 +21811,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "zynga",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b0f24021878ab7c82032946"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
