@@ -21668,6 +21668,32 @@
       "sources": [
         "simplifyjobs"
       ]
+    },
+    {
+      "company": "product manager accelerator",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b0e1b59aef74e732764813d"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "qualcomm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b0e12f7f91499900ee5c016"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
