@@ -21642,6 +21642,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "qualcomm",
+      "ids": [],
+      "urls": [
+        "https://qualcomm.eightfold.ai/careers/job/446722433802"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "kpmg",
+      "ids": [],
+      "urls": [
+        "https://careers.kpmg.ca/jobs/38679?icims=1"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
     }
   ],
   "_version": 2,
