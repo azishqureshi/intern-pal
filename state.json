@@ -16917,8 +16917,8 @@
           "2027-winter"
         ]
       ],
-      "status": "seen",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
@@ -22004,6 +22004,45 @@
       "ids": [],
       "urls": [
         "https://jobright.ai/jobs/info/6b105f38311724ec505f8d2e"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "helcim",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b106ac70e58d1ef57a42a9b"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "tmx group",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1072919889c8801051a3d8"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "nvidia",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1077ff0e58d1ef57a43005"
       ],
       "signatures": [],
       "status": "sent",
