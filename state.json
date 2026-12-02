@@ -21863,6 +21863,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "nvidia",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b0fc25fa4a88ed18814e6ac"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
