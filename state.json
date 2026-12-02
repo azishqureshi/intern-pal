@@ -21824,6 +21824,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "nasdaq",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b0f789a30338aab090ab5b8"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
