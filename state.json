@@ -22108,6 +22108,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "l3harris technologies",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b10b88f277b2b5c22f4900e"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
