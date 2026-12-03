@@ -22050,6 +22050,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "helcim",
+      "ids": [],
+      "urls": [
+        "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
     }
   ],
   "_version": 2,
