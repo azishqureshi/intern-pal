@@ -22063,6 +22063,51 @@
       "sources": [
         "simplifyjobs"
       ]
+    },
+    {
+      "company": "rivian and volkswagen group technologies",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b10c1b63cc7346fb0b29e2e"
+      ],
+      "signatures": [
+        [
+          "data developer intern ai analytics",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "optim structure",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b10bdac7b95ec2d6bf95c50"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "soti",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b10b4e97b95ec2d6bf95790"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
