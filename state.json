@@ -22317,6 +22317,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "manulife",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b11fbe716fb26a9adf2e8fd"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
