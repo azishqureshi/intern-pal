@@ -22407,6 +22407,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "tmx group",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1334aa8871bada0e280971"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
