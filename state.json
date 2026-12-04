@@ -22381,6 +22381,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "black diamond group",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b12eea78871bada0e27d9f7"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
