@@ -22304,6 +22304,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "wsp",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b11e408cb4e76ecee63be9f"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
