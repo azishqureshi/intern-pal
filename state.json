@@ -22420,6 +22420,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "altera",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b135b4f1d0a5ca530b434bf"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
