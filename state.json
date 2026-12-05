@@ -22057,7 +22057,13 @@
       "urls": [
         "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software intern",
+          "calgary ab",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
@@ -22181,7 +22187,13 @@
       "urls": [
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software developer intern ai inference systems",
+          "toronto on remote",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -22451,6 +22463,47 @@
       "channel": "",
       "sources": [
         "simplifyjobs"
+      ]
+    },
+    {
+      "company": "cibc",
+      "ids": [
+        "2619549"
+      ],
+      "urls": [
+        "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kawartha dairy",
+      "ids": [],
+      "urls": [
+        "https://kawartha.bamboohr.com/careers/694"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "analysis group",
+      "ids": [],
+      "urls": [
+        "https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
       ]
     }
   ],
