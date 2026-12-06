@@ -22505,6 +22505,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "squarepoint capital",
+      "ids": [],
+      "urls": [
+        "https://www.squarepoint-capital.com/open-opportunities?gh_jid=7905463&id=7905463"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
     }
   ],
   "_version": 2,
