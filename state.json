@@ -22531,6 +22531,32 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "workday",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1661f31b008128d0cd0ffd"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "workday",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1661e2e00bdd2555936b7f"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
