@@ -22596,6 +22596,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "huawei canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b16f0a26bbb371406babdb1"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "huawei canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b11850c3e3468f6f3db7529"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
