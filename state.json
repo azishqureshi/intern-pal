@@ -22617,8 +22617,8 @@
         "https://jobright.ai/jobs/info/6b11850c3e3468f6f3db7529"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
