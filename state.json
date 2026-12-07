@@ -22518,6 +22518,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "black diamond group",
+      "ids": [],
+      "urls": [
+        "https://career4.successfactors.com/career?career_job_req_id=4911&career_ns=job_listing&company=C0006518414P"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
     }
   ],
   "_version": 2,
