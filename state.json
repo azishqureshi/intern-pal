@@ -22570,6 +22570,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b16e9b06bbb371406bab952"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "manulife",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b16e6511b008128d0cd3adf"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
