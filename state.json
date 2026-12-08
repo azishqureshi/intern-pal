@@ -22768,6 +22768,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "gaogroup",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1824bea9b2dca430aef8bd"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
