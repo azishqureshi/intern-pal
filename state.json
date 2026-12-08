@@ -22646,7 +22646,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ]
     },
     {
@@ -22673,6 +22674,73 @@
       "channel": "general",
       "sources": [
         "internlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [
+        "r0000194267"
+      ],
+      "urls": [
+        "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kpmg",
+      "ids": [],
+      "urls": [
+        "https://students-kpmgca.icims.com/jobs/40396/login"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kpmg",
+      "ids": [],
+      "urls": [
+        "https://students-kpmgca.icims.com/jobs/40495/login"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kpmg",
+      "ids": [],
+      "urls": [
+        "https://students-kpmgca.icims.com/jobs/40397/login"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "black diamond group",
+      "ids": [],
+      "urls": [
+        "https://career4.successfactors.com/career?career_job_req_id=4914&career_ns=job_listing&company=C0006518414P"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
       ]
     }
   ],
