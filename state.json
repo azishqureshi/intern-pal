@@ -22648,6 +22648,32 @@
       "sources": [
         "simplifyjobs"
       ]
+    },
+    {
+      "company": "hakkoda an ibm company",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b177505752291562189e19d"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "hakkoda an ibm company",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1774db846376c5e53cb8b3"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
