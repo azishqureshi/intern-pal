@@ -22807,6 +22807,51 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "kepler communications",
+      "ids": [],
+      "urls": [
+        "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "cboe",
+      "ids": [],
+      "urls": [
+        "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895"
+      ],
+      "signatures": [
+        [
+          "data analyst intern",
+          "toronto on",
+          "2027-winter"
+        ]
+      ],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kensington",
+      "ids": [],
+      "urls": [
+        "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
     }
   ],
   "_version": 2,
