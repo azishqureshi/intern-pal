@@ -22852,6 +22852,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "generac",
+      "ids": [],
+      "urls": [
+        "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
     }
   ],
   "_version": 2,
