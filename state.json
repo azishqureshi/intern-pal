@@ -22893,6 +22893,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "amazon",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1a1de7509662e9fafe0b3d"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
