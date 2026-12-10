@@ -22872,13 +22872,15 @@
         "10489593"
       ],
       "urls": [
-        "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern"
+        "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+        "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern"
       ],
       "signatures": [],
       "status": "sent",
       "channel": "general",
       "sources": [
-        "amazon"
+        "amazon",
+        "canadianlist"
       ]
     },
     {
@@ -22905,6 +22907,73 @@
       "channel": "",
       "sources": [
         "internlist"
+      ]
+    },
+    {
+      "company": "standard aero",
+      "ids": [],
+      "urls": [
+        "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [
+        "r0000194713"
+      ],
+      "urls": [
+        "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "marvell",
+      "ids": [],
+      "urls": [
+        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "dfx5",
+      "ids": [],
+      "urls": [
+        "https://dfx5hq.bamboohr.com/careers/67"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "dfx5",
+      "ids": [],
+      "urls": [
+        "https://dfx5hq.bamboohr.com/careers/69"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
       ]
     }
   ],
