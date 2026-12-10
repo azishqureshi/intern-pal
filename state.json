@@ -22975,6 +22975,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "blackline safety",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1a81db8bc4b81ca059b38b"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
