@@ -23016,6 +23016,71 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "deloitte",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1ad583cff1146cbfb47aff"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "soti",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1ad64d8bc4b81ca059cff7"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "soti",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1ad6398a4d453428afd71c"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "soti",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1ad62ae958dcd03488523c"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "multiverse computing",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1ad415cff1146cbfb47a52"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
