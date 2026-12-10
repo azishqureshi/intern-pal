@@ -23081,6 +23081,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "asana",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1b0b9bb24cbc6d6832bd98"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
