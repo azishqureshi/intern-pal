@@ -23505,6 +23505,25 @@
       "sources": [
         "simplifyjobs"
       ]
+    },
+    {
+      "company": "alayacare",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1c07ab90b92e4d0cd558dc"
+      ],
+      "signatures": [
+        [
+          "intern fullstack developer python",
+          "montreal qc",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
