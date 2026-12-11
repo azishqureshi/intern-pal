@@ -23204,6 +23204,25 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "hitachi energy",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1b38f062673928271bcf8d"
+      ],
+      "signatures": [
+        [
+          "software analyst intern 8months",
+          "toronto on",
+          "2027-winter"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
