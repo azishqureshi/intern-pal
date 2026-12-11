@@ -23563,6 +23563,25 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "mastercard",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1c5fed5ce7b69084d9d9fc"
+      ],
+      "signatures": [
+        [
+          "software developer intern toronto canada",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
