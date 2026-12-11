@@ -23094,6 +23094,45 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "mackenzie investments",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1b2ae34bab701e690cc5e2"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "mackenzie investments",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1b2a9ecff1146cbfb4a4c3"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "aon3d",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1b26471cfd1407e7fe0e14"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
