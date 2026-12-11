@@ -23524,6 +23524,45 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "alayacare",
+      "ids": [],
+      "urls": [
+        "https://alayacare.com/open-positions?gh_jid=8982651002"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "huawei canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1c1a3dca2a1f46a594305b"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "huawei canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1c1a13f37a0e9d31bf5c74"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
