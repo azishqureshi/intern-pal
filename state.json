@@ -23464,7 +23464,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -23605,6 +23606,350 @@
       "signatures": [],
       "status": "sent",
       "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "analog devices",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6ab45bb055e9168cf5ea626c"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "siemens healthineers",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6af22fa71aaffa49f7382733"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "acceldata",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/69fef4b674b5407dd4673447"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "cisco",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1888972577beec1bc1807b"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "missionperform",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b12d110b7f88d2004a8a285"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "delta controls",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b133bc027e95e21ac7184ad"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "hammond power solutions",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b12e4fa64a918e3999f6065"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "hammond power solutions",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b12e4f51d0a5ca530b3e6c7"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "siemens healthineers",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6af22faa1116f6f0a07670b2"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "magnet forensics",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6ae038599e3e874dbfbb33c1"
+      ],
+      "signatures": [
+        [
+          "software developer intern",
+          "waterloo on",
+          "2027-winter"
+        ]
+      ],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "instalily ai",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6a6cf37c57120971bf3ae29c"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "l3harris technologies",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6af8234042ae65e2c8f3b1cd"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "l3harris technologies",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b140bb594d171c12f0e3d76"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "varian",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6af22d89905985ccaa40a3d1"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "acceldata",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6a5d9e3263a8f619507cfbbd"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "chemtrade",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6aaabb56c85610f4a4841427"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "huawei canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6a531fde8a74e077472f75f8"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "huawei canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6a90523ed96ad228f12608ae"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "huawei canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6a88868b680f314a29d3c71f"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "huawei canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6a888686680f314a29d3c71e"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "general dynamics land systemscanada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6ab2efe078c69ff506c414d9"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "general dynamics land systemscanada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6ab2f0008254c44790e581d7"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "fluidai medical",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6aad7ed53dbb1f8967cedcec"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "bree",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6abea6fa064da25272e01f0e"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "bree",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6a9b2a832cdc5958f53eb1e6"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "delta controls",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6ae15bd905a39c3e2c712233"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
       "sources": [
         "internlist"
       ]
