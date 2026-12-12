@@ -23582,6 +23582,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "mastercard",
+      "ids": [],
+      "urls": [
+        "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "optim structure",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1c7c144818b9566e31a3b1"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
