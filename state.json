@@ -23744,8 +23744,8 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
