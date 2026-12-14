@@ -23828,8 +23828,8 @@
         "https://jobright.ai/jobs/info/6af22faa1116f6f0a07670b2"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
@@ -24248,6 +24248,82 @@
         "https://jobright.ai/jobs/info/6b1f786ee336e7f922a29e4a"
       ],
       "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f80468c0267a4944612a1"
+      ],
+      "signatures": [
+        [
+          "capital markets qts software developer montreal 4 months",
+          "montreal qc",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f80468c0267a4944612a3"
+      ],
+      "signatures": [
+        [
+          "intern opportunities rbc borealis software developer 4 8 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f803acc9b43b09beb26cb"
+      ],
+      "signatures": [
+        [
+          "intern opportunities rbc borealis machine learning software developer 4 8 months",
+          "toronto on vancouver bc",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f803d8c0267a49446129c"
+      ],
+      "signatures": [
+        [
+          "intern opportunities technology operations software developer 8 12 months",
+          "toronto on calgary ab montreal qc halifax ns vancouver bc",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
