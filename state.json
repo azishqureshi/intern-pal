@@ -24028,6 +24028,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "mackenzie investments",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f529aca2a1f46a59489bb"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
