@@ -24409,6 +24409,59 @@
       "sources": [
         "simplifyjobs"
       ]
+    },
+    {
+      "company": "rbc",
+      "ids": [
+        "r0000194607"
+      ],
+      "urls": [
+        "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b200e32e336e7f922a2af5a"
+      ],
+      "signatures": [
+        [
+          "cdo business intelligence developer developer intern 4 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b200e2db60c288f0739ad7f"
+      ],
+      "signatures": [
+        [
+          "hr ai developer intern 4 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
