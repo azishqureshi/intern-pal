@@ -24522,6 +24522,120 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "capital one",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b20616f999440b862fdc1eb"
+      ],
+      "signatures": [
+        [
+          "intern backend software developer team customer acquisitions app experience",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "capital one",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b206176e336e7f922a2ccac"
+      ],
+      "signatures": [
+        [
+          "intern full stack software developer team integrated storefront",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "capital one",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b206178b60c288f0739cb83"
+      ],
+      "signatures": [
+        [
+          "intern full stack software developer team tachyon one",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "capital one",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b206170999440b862fdc1ed"
+      ],
+      "signatures": [
+        [
+          "intern backend software developer team backtothecredit",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "capital one",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2061618c0267a4944641f0"
+      ],
+      "signatures": [
+        [
+          "intern full stack software developer team sprout",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "capital one",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b206167b60c288f0739cb75"
+      ],
+      "signatures": [
+        [
+          "intern full stack software developer team pickle",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
