@@ -24490,6 +24490,38 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "sap",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2032e2e8907145b65b5990"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "mastercard",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b203874999440b862fdb46a"
+      ],
+      "signatures": [
+        [
+          "software developer intern vancouver canada",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
