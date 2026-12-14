@@ -24429,7 +24429,8 @@
       "company": "rbc",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b200e32e336e7f922a2af5a"
+        "https://jobright.ai/jobs/info/6b200e32e336e7f922a2af5a",
+        "https://jobright.ai/jobs/info/6b201c32a3e8a71b2c7de83a"
       ],
       "signatures": [
         [
@@ -24448,7 +24449,8 @@
       "company": "rbc",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b200e2db60c288f0739ad7f"
+        "https://jobright.ai/jobs/info/6b200e2db60c288f0739ad7f",
+        "https://jobright.ai/jobs/info/6b201c5aa3e8a71b2c7de85c"
       ],
       "signatures": [
         [
@@ -24457,6 +24459,32 @@
           "2027-summer"
         ]
       ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "mastercard",
+      "ids": [],
+      "urls": [
+        "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "solace",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2015c35db7d5b78193a576"
+      ],
+      "signatures": [],
       "status": "sent",
       "channel": "general",
       "sources": [
