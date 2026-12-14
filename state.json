@@ -7598,7 +7598,8 @@
       "company": "hitachi",
       "ids": [],
       "urls": [
-        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Fall-2026--8-months-_R0148741"
+        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Fall-2026--8-months-_R0148741",
+        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861"
       ],
       "signatures": [
         [
@@ -23009,7 +23010,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "wealth management technology developer intern",
+          "toronto on vancouver bc",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
@@ -23155,7 +23162,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software developer intern",
+          "montreal qc calgary ab toronto on vancouver bc halifax ns",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23171,7 +23184,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "technical systems analyst",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23187,7 +23206,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software developer intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23201,7 +23226,13 @@
       "urls": [
         "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "ai integration intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23281,7 +23312,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "wealth management data analyst intern",
+          "toronto on vancouver bc",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23296,7 +23333,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "technology operations intern",
+          "toronto on halifax ns",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23311,7 +23354,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "machine learning software developer intern",
+          "toronto on vancouver bc",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23324,7 +23373,13 @@
       "urls": [
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "robotics research intern computer vision",
+          "waterloo on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23350,7 +23405,13 @@
       "urls": [
         "https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "corporate platforms finance data and reporting",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23363,7 +23424,13 @@
       "urls": [
         "https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "data science intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23376,7 +23443,13 @@
       "urls": [
         "https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "data developer intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23408,7 +23481,13 @@
       "urls": [
         "https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "fixed income platform developer",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23421,7 +23500,13 @@
       "urls": [
         "https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "global macro research analyst intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23460,7 +23545,13 @@
       "urls": [
         "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software developer intern",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23534,7 +23625,13 @@
       "urls": [
         "https://alayacare.com/open-positions?gh_jid=8982651002"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "fullstack developer intern",
+          "montreal qc",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
@@ -23593,7 +23690,13 @@
       "urls": [
         "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software developer intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
@@ -23981,7 +24084,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "creditor insurance product analyst intern",
+          "mississauga on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -23996,7 +24105,13 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "data analyst intern commercial banking",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "discovered",
       "channel": "",
       "sources": [
@@ -24034,6 +24149,103 @@
       "ids": [],
       "urls": [
         "https://jobright.ai/jobs/info/6b1f529aca2a1f46a59489bb"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "huawei",
+      "ids": [],
+      "urls": [
+        "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "huawei",
+      "ids": [],
+      "urls": [
+        "https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "huawei",
+      "ids": [],
+      "urls": [
+        "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "huawei",
+      "ids": [],
+      "urls": [
+        "https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "rockwell automation",
+      "ids": [],
+      "urls": [
+        "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1"
+      ],
+      "signatures": [
+        [
+          "robotics integration developer intern",
+          "waterloo on",
+          "2027-summer"
+        ]
+      ],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "ig gestion de patrimoine",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f788f5db7d5b78193924c"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "ig gestion de patrimoine",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f786ee336e7f922a29e4a"
       ],
       "signatures": [],
       "status": "sent",
