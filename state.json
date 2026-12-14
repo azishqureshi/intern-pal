@@ -24258,7 +24258,8 @@
       "company": "rbc",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b1f80468c0267a4944612a1"
+        "https://jobright.ai/jobs/info/6b1f80468c0267a4944612a1",
+        "https://jobright.ai/jobs/info/6b1f8f808c0267a49446141f"
       ],
       "signatures": [
         [
@@ -24321,6 +24322,44 @@
         [
           "intern opportunities technology operations software developer 8 12 months",
           "toronto on calgary ab montreal qc halifax ns vancouver bc",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "canadian nuclear laboratories",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f8ee0b85f755e2216bb8f"
+      ],
+      "signatures": [
+        [
+          "intern program software developer intern",
+          "laurentian hills on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b1f8f78e8907145b65b3d9e"
+      ],
+      "signatures": [
+        [
+          "intern opportunities capital markets qts software developer 4 months",
+          "toronto on",
           "2027-summer"
         ]
       ],
