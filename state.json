@@ -24417,7 +24417,8 @@
         "r0000194607"
       ],
       "urls": [
-        "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607"
+        "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607",
+        "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1"
       ],
       "signatures": [],
       "status": "sent",
@@ -24714,6 +24715,19 @@
       "channel": "general",
       "sources": [
         "simplifyjobs"
+      ]
+    },
+    {
+      "company": "cn",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b207bf5999440b862fdca84"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
       ]
     }
   ],
