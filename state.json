@@ -25069,6 +25069,19 @@
       "sources": [
         "simplifyjobs"
       ]
+    },
+    {
+      "company": "l3harris technologies",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2196007f1a1669054d12c7"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
