@@ -25043,6 +25043,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "scotiabank",
+      "ids": [],
+      "urls": [
+        "https://jobs.scotiabank.com/job/605898017?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "pricewaterhousecoopers pwc",
+      "ids": [],
+      "urls": [
+        "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
     }
   ],
   "_version": 2,
