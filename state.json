@@ -24742,6 +24742,19 @@
       "sources": [
         "simplifyjobs"
       ]
+    },
+    {
+      "company": "bree",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b20dfac22255db1d5b2d016"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
