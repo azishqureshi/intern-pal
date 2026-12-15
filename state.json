@@ -25017,6 +25017,32 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "mackenzie investments",
+      "ids": [],
+      "urls": [
+        "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "colorstech solar",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b21640bf16ddea9fb4be07b"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
