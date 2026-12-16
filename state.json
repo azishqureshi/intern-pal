@@ -25080,8 +25080,8 @@
         "https://jobright.ai/jobs/info/6b2196007f1a1669054d12c7"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
@@ -25125,6 +25125,19 @@
       "channel": "",
       "sources": [
         "canadianlist"
+      ]
+    },
+    {
+      "company": "gaotek",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2287d7a6f00505d4e60272"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
       ]
     }
   ],
