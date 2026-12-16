@@ -25178,6 +25178,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "cisco",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b22dc2b1088b4cc18e44ca3"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
