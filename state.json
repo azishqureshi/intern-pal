@@ -25193,6 +25193,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "cgi",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b22f8561088b4cc18e45f63"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
