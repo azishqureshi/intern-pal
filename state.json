@@ -25165,6 +25165,19 @@
       "sources": [
         "simplifyjobs"
       ]
+    },
+    {
+      "company": "synopsys",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b22bf3a93b485be543404f6"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
