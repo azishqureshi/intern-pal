@@ -25152,6 +25152,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "synopsys",
+      "ids": [],
+      "urls": [
+        "https://synopsys.avature.net/careers/JobDetail/20043"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
     }
   ],
   "_version": 2,
