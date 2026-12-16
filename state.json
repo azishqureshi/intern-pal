@@ -25139,6 +25139,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "confidential",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b22a3daa6f00505d4e60b96"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
