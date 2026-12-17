@@ -925,7 +925,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "legacy"
+        "legacy",
+        "canadianlist"
       ]
     },
     {
@@ -23291,7 +23292,8 @@
       "company": "hitachi rail",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b1b5ff75eb9f35750a9b38c"
+        "https://jobright.ai/jobs/info/6b1b5ff75eb9f35750a9b38c",
+        "https://jobright.ai/jobs/info/6b242683d32cd76f641e65bd"
       ],
       "signatures": [
         [
@@ -25539,6 +25541,21 @@
       "channel": "general",
       "sources": [
         "internlist"
+      ]
+    },
+    {
+      "company": "amd",
+      "ids": [
+        "91308"
+      ],
+      "urls": [
+        "https://careers.amd.com/jobs/91308?icims=1"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
       ]
     }
   ],
