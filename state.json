@@ -25264,7 +25264,49 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "fanduel",
+      "ids": [],
+      "urls": [
+        "https://boards.greenhouse.io/embed/job_app?token=8496320"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "mackenzie investments",
+      "ids": [],
+      "urls": [
+        "https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [
+        "r0000195326"
+      ],
+      "urls": [
+        "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
       ]
     }
   ],
