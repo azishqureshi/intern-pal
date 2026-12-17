@@ -25250,6 +25250,22 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "rbc",
+      "ids": [
+        "r0000195037"
+      ],
+      "urls": [
+        "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
+        "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "simplifyjobs"
+      ]
     }
   ],
   "_version": 2,
