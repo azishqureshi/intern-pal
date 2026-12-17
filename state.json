@@ -23883,8 +23883,8 @@
         "https://jobright.ai/jobs/info/6a6cf37c57120971bf3ae29c"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
@@ -25563,6 +25563,32 @@
       "ids": [],
       "urls": [
         "https://jobright.ai/jobs/info/6b242eb279cb96bfd8bf1122"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "hub international",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2440d7426e365208325261"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b245006d32cd76f641e7d42"
       ],
       "signatures": [],
       "status": "sent",
