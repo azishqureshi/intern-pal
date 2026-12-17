@@ -25308,6 +25308,25 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2360d4155d4348d2e28e03"
+      ],
+      "signatures": [
+        [
+          "intern opportunities capital markets qts software developer 4 months halifax",
+          "halifax ns bedford ns",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
