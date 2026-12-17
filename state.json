@@ -25237,6 +25237,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "seequent",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b231402d650a1260a42a815"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
