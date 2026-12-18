@@ -25596,6 +25596,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "mcgill university",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b24642bd32cd76f641e85e8"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "mcgill university",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b246419e1324869ae9ff81a"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
