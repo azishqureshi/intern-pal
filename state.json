@@ -25635,7 +25635,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ]
     },
     {
@@ -25662,6 +25663,19 @@
       "channel": "general",
       "sources": [
         "internlist"
+      ]
+    },
+    {
+      "company": "intel",
+      "ids": [],
+      "urls": [
+        "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
       ]
     }
   ],
