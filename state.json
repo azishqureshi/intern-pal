@@ -25622,6 +25622,47 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "rbc",
+      "ids": [
+        "r0000194718"
+      ],
+      "urls": [
+        "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "canada life",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b246b8b4f423626a864f13c"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "canada life",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b246b654f423626a864f126"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
