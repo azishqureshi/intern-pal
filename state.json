@@ -25677,6 +25677,38 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "international civil aviation organization",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b255ce7095adb9185284356"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "demonware",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25634db389ac6326ac04f9"
+      ],
+      "signatures": [
+        [
+          "co ops software developer demonware vancouver",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
