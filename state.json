@@ -25767,6 +25767,45 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "mirego",
+      "ids": [],
+      "urls": [
+        "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "amazon",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25af648c05d77f41266fd1"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "eaton",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25b0e214df4cb6e63c6725"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
