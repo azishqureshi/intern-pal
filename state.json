@@ -25709,6 +25709,25 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "infinity ward",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b257293b389ac6326ac0dd0"
+      ],
+      "signatures": [
+        [
+          "co ops software developer demonware vancouver",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
