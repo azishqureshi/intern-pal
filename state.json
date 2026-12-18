@@ -25728,6 +25728,45 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "eaton",
+      "ids": [],
+      "urls": [
+        "https://eaton.eightfold.ai/careers/job/687240420337"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2586d5095adb9185285c7f"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "karbon digital",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b258e0e095adb9185285f6f"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
