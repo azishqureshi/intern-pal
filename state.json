@@ -26270,6 +26270,45 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "hakkoda an ibm company",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25f2af6b78cb6383708c7b"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "hakkoda an ibm company",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25eca414df4cb6e63c7f31"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "hakkoda an ibm company",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25f5b18adab3bec560cf42"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
