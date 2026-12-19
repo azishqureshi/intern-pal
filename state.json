@@ -26400,6 +26400,45 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "cn",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b26d231095adb918528a6f6"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b26d229b389ac6326ac6225"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b26d21c6b78cb638370a85c"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
