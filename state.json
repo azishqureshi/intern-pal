@@ -25806,6 +25806,73 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "amazon",
+      "ids": [
+        "10633697"
+      ],
+      "urls": [
+        "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25c3fc095adb9185287d7c"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25c3fab389ac6326ac3940"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25c3f86b78cb6383707e9f"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b25c3f06b78cb6383707e9d"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
