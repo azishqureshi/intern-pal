@@ -26012,8 +26012,8 @@
         "https://jobright.ai/jobs/info/6b25b0e214df4cb6e63c6725"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
