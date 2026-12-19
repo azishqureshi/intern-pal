@@ -26387,6 +26387,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "microsoft",
+      "ids": [],
+      "urls": [
+        "https://apply.careers.microsoft.com/careers/job/1970393557133781?hl=en"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
     }
   ],
   "_version": 2,
