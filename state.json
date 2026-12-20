@@ -26439,6 +26439,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "hakkoda an ibm company",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2738678adab3bec560f70d"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
