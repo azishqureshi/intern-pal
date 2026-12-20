@@ -25944,7 +25944,13 @@
       "urls": [
         "https://eaton.eightfold.ai/careers/job/687240420337"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software developer intern",
+          "burlington on",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
@@ -26026,7 +26032,13 @@
       "urls": [
         "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "junior software developer developer intern",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
@@ -26451,6 +26463,51 @@
       "channel": "general",
       "sources": [
         "internlist"
+      ]
+    },
+    {
+      "company": "amii",
+      "ids": [],
+      "urls": [
+        "https://amii.bamboohr.com/careers/260"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "mirego",
+      "ids": [],
+      "urls": [
+        "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf"
+      ],
+      "signatures": [
+        [
+          "software developer intern",
+          "montreal qc",
+          "2027-summer"
+        ]
+      ],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "proofpoint",
+      "ids": [],
+      "urls": [
+        "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
       ]
     }
   ],
