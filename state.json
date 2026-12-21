@@ -26574,6 +26574,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "voith paper",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b295050b389ac6326acbe72"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "voith group",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2956fab389ac6326acc3a1"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
