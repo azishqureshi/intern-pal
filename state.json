@@ -26556,8 +26556,8 @@
         "https://jobright.ai/jobs/info/6b28e7a28c05d77f4126eac5"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
@@ -26569,8 +26569,8 @@
         "https://jobright.ai/jobs/info/6b28e78eb389ac6326aca6fa"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
