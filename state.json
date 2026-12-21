@@ -26639,6 +26639,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "jonas software",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b29696d14df4cb6e63d0cd2"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
