@@ -26600,6 +26600,45 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "gaotek",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b29740a8c05d77f412718e3"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "voith paper",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b295719095adb9185290894"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "jonas software",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2971988adab3bec5615c40"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
