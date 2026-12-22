@@ -26739,6 +26739,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "interact health pro",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2a89d2fa9450e2fd079f86"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
