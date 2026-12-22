@@ -26834,6 +26834,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "kepler communications",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2af4820ca95bbbff87eddd"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
