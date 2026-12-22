@@ -26697,7 +26697,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ]
     },
     {
@@ -26705,6 +26706,19 @@
       "ids": [],
       "urls": [
         "https://jobright.ai/jobs/info/6b29d8b314df4cb6e63d46e8"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "hakkoda an ibm company",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b29ec99095adb9185295137"
       ],
       "signatures": [],
       "status": "sent",
