@@ -26752,6 +26752,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "techo bloc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2aa24f90afa188b0bcce44"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
