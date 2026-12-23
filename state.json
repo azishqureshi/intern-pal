@@ -26925,6 +26925,19 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "techo bloc",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2bd561b9c5ea21ace09151"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
