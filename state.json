@@ -26988,7 +26988,34 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kepler communications",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2c280dc59bb841665fc134"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "clio",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2c2c2d7906d2159fe496af"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
       ]
     }
   ],
