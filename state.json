@@ -26951,6 +26951,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "bdo canada",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2c088d3e6a59afa76cadc9"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "co operators",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2bfee4c59bb841665faa07"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
