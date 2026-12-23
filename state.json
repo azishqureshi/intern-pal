@@ -26847,6 +26847,84 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "chubb",
+      "ids": [],
+      "urls": [
+        "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "encepta",
+      "ids": [],
+      "urls": [
+        "https://encepta.bamboohr.com/careers/190"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "rio tinto",
+      "ids": [],
+      "urls": [
+        "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kepler communications",
+      "ids": [],
+      "urls": [
+        "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "precision drilling",
+      "ids": [],
+      "urls": [
+        "https://career4.successfactors.com/career?career_job_req_id=34005&career_ns=job_listing&company=precisiondril"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "precision drilling",
+      "ids": [],
+      "urls": [
+        "https://career4.successfactors.com/career?career_job_req_id=34002&career_ns=job_listing&company=precisiondril"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
     }
   ],
   "_version": 2,
