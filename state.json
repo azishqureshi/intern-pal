@@ -26938,6 +26938,19 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "kepler communications",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2beac07906d2159fe4726b"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
