@@ -27017,6 +27017,32 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "clio",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2c3584b9c5ea21ace0c1d2"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
+    },
+    {
+      "company": "ontario energy board",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b183841a54f2b9c74e64fd7"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
