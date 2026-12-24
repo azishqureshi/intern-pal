@@ -27108,6 +27108,25 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "alstom",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2ca4bc7906d2159fe4bf36"
+      ],
+      "signatures": [
+        [
+          "data science ai quality job details alstom",
+          "st bruno de montarville qc",
+          "2027-winter"
+        ]
+      ],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
