@@ -27127,6 +27127,25 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "protocase",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b2d4bae01d02c0be7f12483"
+      ],
+      "signatures": [
+        [
+          "software developer intern",
+          "sydney ns",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ]
     }
   ],
   "_version": 2,
