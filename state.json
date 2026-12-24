@@ -27038,8 +27038,8 @@
         "https://jobright.ai/jobs/info/6b183841a54f2b9c74e64fd7"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
