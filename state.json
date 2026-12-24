@@ -27043,6 +27043,71 @@
       "sources": [
         "internlist"
       ]
+    },
+    {
+      "company": "connor clark lunn financial group",
+      "ids": [],
+      "urls": [
+        "https://cclfg.cclgroup.com/careers/opportunities/posting?gh_jid=4566507009"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kepler communications",
+      "ids": [],
+      "urls": [
+        "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "pcl construction",
+      "ids": [],
+      "urls": [
+        "https://careers.pcl.com/job/Edmonton-Student-AI-Developer-AB/1460986200"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "kepler communications",
+      "ids": [],
+      "urls": [
+        "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "td synnex",
+      "ids": [],
+      "urls": [
+        "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
+      ]
     }
   ],
   "_version": 2,
