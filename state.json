@@ -27410,6 +27410,84 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
+    },
+    {
+      "company": "ibm",
+      "ids": [],
+      "urls": [
+        "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ]
     }
   ],
   "_version": 2,
