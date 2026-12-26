@@ -20197,8 +20197,8 @@
         "https://jobright.ai/jobs/info/6ae4c49bd45dc30fb7d31e19"
       ],
       "signatures": [],
-      "status": "discovered",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "internlist"
       ]
