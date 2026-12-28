@@ -544,7 +544,8 @@
         "legacy",
         "amazon",
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -574,7 +575,8 @@
         "legacy",
         "amazon",
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -634,7 +636,8 @@
       "sources": [
         "legacy",
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -3691,7 +3694,8 @@
       "sources": [
         "legacy",
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -4402,13 +4406,20 @@
       "urls": [
         "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10620"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software developer intern android",
+          "mississauga on",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
         "legacy",
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -4431,7 +4442,8 @@
       "sources": [
         "legacy",
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -4542,7 +4554,8 @@
       "sources": [
         "legacy",
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -6548,7 +6561,8 @@
       "channel": "",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -6596,7 +6610,8 @@
       "channel": "",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -6669,7 +6684,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -6932,7 +6948,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7023,7 +7040,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7044,7 +7062,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7103,7 +7122,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7245,7 +7265,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7264,7 +7285,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7493,7 +7515,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7532,7 +7555,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7590,7 +7614,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7623,7 +7648,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7726,7 +7752,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7823,7 +7850,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7851,7 +7879,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7928,7 +7957,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -7941,7 +7971,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8077,7 +8108,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8109,7 +8141,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8169,7 +8202,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8191,11 +8225,18 @@
       "urls": [
         "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--May-2027---12-Months-_R10638"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "associate product manager intern",
+          "mississauga on",
+          "2027-summer"
+        ]
+      ],
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8570,7 +8611,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8685,7 +8727,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8730,7 +8773,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8794,7 +8838,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8807,7 +8852,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8897,7 +8943,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -8994,7 +9041,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9059,7 +9107,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9072,7 +9121,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9085,7 +9135,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9175,7 +9226,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9214,7 +9266,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9233,7 +9286,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9297,7 +9351,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9374,7 +9429,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9400,7 +9456,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9426,7 +9483,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9452,7 +9510,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9465,7 +9524,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9478,7 +9538,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9542,7 +9603,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9613,7 +9675,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9626,7 +9689,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9793,7 +9857,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9819,7 +9884,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9851,7 +9917,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9883,7 +9950,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9954,7 +10022,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -9980,7 +10049,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -10032,7 +10102,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -10110,7 +10181,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -10292,7 +10364,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -10366,7 +10439,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -10388,7 +10462,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -10466,7 +10541,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -10492,7 +10568,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -10973,7 +11050,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -11016,7 +11094,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -11042,7 +11121,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -11087,7 +11167,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -13501,7 +13582,8 @@
       "company": "doordash",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6abaf0e3d2914e9273eee2a8"
+        "https://jobright.ai/jobs/info/6abaf0e3d2914e9273eee2a8",
+        "https://www.the-inroad.com/apply/64119"
       ],
       "signatures": [
         [
@@ -13513,7 +13595,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "internlist"
+        "internlist",
+        "inroad"
       ]
     },
     {
@@ -16127,7 +16210,8 @@
       "company": "4ag robotics",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6aac29e72e757fcb5c8b40d4"
+        "https://jobright.ai/jobs/info/6aac29e72e757fcb5c8b40d4",
+        "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077"
       ],
       "signatures": [
         [
@@ -16139,7 +16223,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "internlist"
+        "internlist",
+        "canadiantech"
       ]
     },
     {
@@ -17696,10 +17781,11 @@
         "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -17734,7 +17820,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -17915,7 +18002,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -18097,7 +18185,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -18728,10 +18817,11 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -18741,10 +18831,11 @@
         "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -18773,10 +18864,11 @@
         "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -18805,10 +18897,11 @@
         "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72456"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -18824,10 +18917,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -19134,10 +19228,11 @@
         "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -19526,10 +19621,11 @@
         "https://birdseyeaccount.bamboohr.com/careers/286"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -19539,10 +19635,11 @@
         "https://q-block-computing.breezy.hr/p/6d13d3d6cc7e-embedded-systems-developer-intern"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -19777,12 +19874,19 @@
       "urls": [
         "https://qualcomm.eightfold.ai/careers/job/446722198182"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "gpu compiler developer intern",
+          "markham on",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -19791,12 +19895,19 @@
       "urls": [
         "https://careers.roblox.com/jobs/8386080?gh_jid=8386080"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "software developer intern engine",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -19870,11 +19981,18 @@
       "urls": [
         "https://qualcomm.eightfold.ai/careers/job/446722176432"
       ],
-      "signatures": [],
-      "status": "discovered",
+      "signatures": [
+        [
+          "ai machine learning intern",
+          "markham on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -20728,10 +20846,11 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -20747,10 +20866,11 @@
           "2027-fall"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -20766,10 +20886,11 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -20785,10 +20906,11 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -20954,10 +21076,11 @@
         "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -20980,10 +21103,11 @@
         "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011271101"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21010,7 +21134,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21115,7 +21240,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21128,7 +21254,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21146,10 +21273,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21167,10 +21295,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21188,10 +21317,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21378,10 +21508,11 @@
         "https://careers.kpmg.ca/jobs/38148?icims=1"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21397,10 +21528,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21410,10 +21542,11 @@
         "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21442,10 +21575,11 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21664,12 +21798,19 @@
       "urls": [
         "https://qualcomm.eightfold.ai/careers/job/446722433802"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "embedded software developer intern",
+          "markham on",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21678,12 +21819,19 @@
       "urls": [
         "https://careers.kpmg.ca/jobs/38679?icims=1"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "ai builder intern",
+          "montreal qc toronto on vancouver bc calgary ab",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21721,11 +21869,18 @@
         "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932",
         "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932"
       ],
-      "signatures": [],
-      "status": "discovered",
+      "signatures": [
+        [
+          "data science analyst intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21736,11 +21891,18 @@
       "urls": [
         "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930"
       ],
-      "signatures": [],
-      "status": "discovered",
+      "signatures": [
+        [
+          "data analyst intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21751,11 +21913,18 @@
       "urls": [
         "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874"
       ],
-      "signatures": [],
-      "status": "discovered",
+      "signatures": [
+        [
+          "valuation product controls analyst intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21900,12 +22069,19 @@
       "urls": [
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1"
       ],
-      "signatures": [],
-      "status": "discovered",
+      "signatures": [
+        [
+          "deep learning software developer intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
       "channel": "",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21914,11 +22090,18 @@
       "urls": [
         "https://jobs.smartrecruiters.com/Klick1/744000164669430"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "associate data solutions consultant intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21927,11 +22110,18 @@
       "urls": [
         "https://jobs.smartrecruiters.com/Klick1/744000164670459"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "associate analyst intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -21966,11 +22156,18 @@
       "urls": [
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214"
       ],
-      "signatures": [],
-      "status": "discovered",
+      "signatures": [
+        [
+          "deep learning applied research intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22087,7 +22284,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22154,11 +22352,18 @@
       "urls": [
         "https://qualcomm.eightfold.ai/careers/job/446722470696"
       ],
-      "signatures": [],
+      "signatures": [
+        [
+          "ai ml research intern",
+          "markham on",
+          "2027-summer"
+        ]
+      ],
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22213,10 +22418,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22375,10 +22581,11 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22519,10 +22726,11 @@
         "https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22661,12 +22869,19 @@
       "urls": [
         "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093"
       ],
-      "signatures": [],
-      "status": "discovered",
+      "signatures": [
+        [
+          "software developer intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
       "channel": "",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22703,11 +22918,18 @@
       "urls": [
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267"
       ],
-      "signatures": [],
-      "status": "discovered",
+      "signatures": [
+        [
+          "data team intern",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22853,10 +23075,11 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22879,10 +23102,11 @@
         "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22899,7 +23123,8 @@
       "channel": "general",
       "sources": [
         "amazon",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22944,7 +23169,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22963,10 +23189,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -22989,10 +23216,11 @@
         "https://dfx5hq.bamboohr.com/careers/67"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23002,10 +23230,11 @@
         "https://dfx5hq.bamboohr.com/careers/69"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23047,7 +23276,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23206,7 +23436,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23235,7 +23466,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23259,7 +23491,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23275,11 +23508,12 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23369,10 +23603,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23397,10 +23632,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23425,10 +23661,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23476,10 +23713,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23495,10 +23733,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23514,10 +23753,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23533,10 +23773,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23552,10 +23793,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23571,10 +23813,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23616,11 +23859,12 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
         "canadianlist",
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadiantech"
       ]
     },
     {
@@ -23668,7 +23912,8 @@
       "company": "alayacare",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b1c07ab90b92e4d0cd558dc"
+        "https://jobright.ai/jobs/info/6b1c07ab90b92e4d0cd558dc",
+        "https://www.the-inroad.com/apply/68255"
       ],
       "signatures": [
         [
@@ -23680,7 +23925,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "internlist"
+        "internlist",
+        "inroad"
       ]
     },
     {
@@ -23700,7 +23946,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -23765,7 +24012,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24141,10 +24389,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24162,10 +24411,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24189,10 +24439,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24241,10 +24492,11 @@
         "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24254,10 +24506,11 @@
         "https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24267,10 +24520,11 @@
         "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24280,10 +24534,11 @@
         "https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24469,7 +24724,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24492,7 +24748,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24515,7 +24772,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24575,7 +24833,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24627,7 +24886,8 @@
       "company": "capital one",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b20616f999440b862fdc1eb"
+        "https://jobright.ai/jobs/info/6b20616f999440b862fdc1eb",
+        "https://www.the-inroad.com/apply/68932"
       ],
       "signatures": [
         [
@@ -24639,14 +24899,16 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "internlist"
+        "internlist",
+        "inroad"
       ]
     },
     {
       "company": "capital one",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b206176e336e7f922a2ccac"
+        "https://jobright.ai/jobs/info/6b206176e336e7f922a2ccac",
+        "https://www.the-inroad.com/apply/68931"
       ],
       "signatures": [
         [
@@ -24658,14 +24920,16 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "internlist"
+        "internlist",
+        "inroad"
       ]
     },
     {
       "company": "capital one",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b206178b60c288f0739cb83"
+        "https://jobright.ai/jobs/info/6b206178b60c288f0739cb83",
+        "https://www.the-inroad.com/apply/68928"
       ],
       "signatures": [
         [
@@ -24677,14 +24941,16 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "internlist"
+        "internlist",
+        "inroad"
       ]
     },
     {
       "company": "capital one",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b206170999440b862fdc1ed"
+        "https://jobright.ai/jobs/info/6b206170999440b862fdc1ed",
+        "https://www.the-inroad.com/apply/68929"
       ],
       "signatures": [
         [
@@ -24696,14 +24962,16 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "internlist"
+        "internlist",
+        "inroad"
       ]
     },
     {
       "company": "capital one",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b2061618c0267a4944641f0"
+        "https://jobright.ai/jobs/info/6b2061618c0267a4944641f0",
+        "https://www.the-inroad.com/apply/68933"
       ],
       "signatures": [
         [
@@ -24715,14 +24983,16 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "internlist"
+        "internlist",
+        "inroad"
       ]
     },
     {
       "company": "capital one",
       "ids": [],
       "urls": [
-        "https://jobright.ai/jobs/info/6b206167b60c288f0739cb75"
+        "https://jobright.ai/jobs/info/6b206167b60c288f0739cb75",
+        "https://www.the-inroad.com/apply/68930"
       ],
       "signatures": [
         [
@@ -24734,7 +25004,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "internlist"
+        "internlist",
+        "inroad"
       ]
     },
     {
@@ -24754,7 +25025,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24774,7 +25046,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24794,7 +25067,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24814,7 +25088,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24834,7 +25109,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24854,7 +25130,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24881,7 +25158,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24913,7 +25191,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24932,7 +25211,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24964,7 +25244,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -24983,7 +25264,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25028,10 +25310,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25050,10 +25333,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25072,10 +25356,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25094,10 +25379,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25116,10 +25402,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25138,10 +25425,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25159,10 +25447,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25248,7 +25537,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25319,10 +25609,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25368,7 +25659,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25428,7 +25720,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25449,7 +25742,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25481,11 +25775,12 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25523,10 +25818,11 @@
         "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25852,11 +26148,12 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -25966,7 +26263,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26054,7 +26352,8 @@
       "channel": "general",
       "sources": [
         "simplifyjobs",
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26118,10 +26417,11 @@
         "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26150,10 +26450,11 @@
           "2027-winter"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26163,10 +26464,11 @@
         "https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26176,10 +26478,11 @@
         "https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26202,10 +26505,11 @@
         "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26217,10 +26521,11 @@
         "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403-1"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26230,10 +26535,11 @@
         "https://amii.bamboohr.com/careers/258"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26243,10 +26549,11 @@
         "https://csmc.bamboohr.com/careers/66"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26256,10 +26563,11 @@
         "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233?ats=successfactors"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26275,10 +26583,11 @@
           "2027-fall"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26288,10 +26597,11 @@
         "https://boards.greenhouse.io/orennia/jobs/5510007008"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26483,10 +26793,11 @@
         "https://amii.bamboohr.com/careers/260"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26502,10 +26813,11 @@
           "2027-summer"
         ]
       ],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -26515,10 +26827,11 @@
         "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1"
       ],
       "signatures": [],
-      "status": "discovered",
+      "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "canadiantech"
       ]
     },
     {
@@ -27932,11 +28245,2653 @@
       "sources": [
         "canadianlist"
       ]
+    },
+    {
+      "company": "mongodb",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/78068"
+      ],
+      "signatures": [
+        [
+          "2027 sales intern toronto",
+          "toronto",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "td synnex",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/76087"
+      ],
+      "signatures": [
+        [
+          "ai pioneer intern program programme de stage pionniers de lia ete 2027",
+          "mississauga on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/73278"
+      ],
+      "signatures": [
+        [
+          "intern opportunities technology operations operations associate 4 months",
+          "3 locations",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/73413"
+      ],
+      "signatures": [
+        [
+          "intern opportunities technology operations operations associate 8 12 months",
+          "2 locations",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "chubb",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/76212"
+      ],
+      "signatures": [
+        [
+          "summer intern analytics",
+          "markham on ca",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/69779"
+      ],
+      "signatures": [
+        [
+          "intern opportunities technology operations technical systems analyst 8 12 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "fanduel",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/70039"
+      ],
+      "signatures": [
+        [
+          "canada research insights intern winter",
+          "toronto downtown office",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "superhuman",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/69833"
+      ],
+      "signatures": [
+        [
+          "machine learning research intern",
+          "toronto",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "rbc",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/68673"
+      ],
+      "signatures": [
+        [
+          "intern opportunities technology operations cyber security analyst 8 12 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "hpe",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62702"
+      ],
+      "signatures": [
+        [
+          "software developer intern ai assisted developer stagiaire en developpement de logiciel developpement assiste par lia ete 2027",
+          "st laurent qc",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "capital one",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/66017"
+      ],
+      "signatures": [
+        [
+          "intern data scientist",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "capital one",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/66016"
+      ],
+      "signatures": [
+        [
+          "intern data analytics developer",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "hewlett packard enterprise",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62839"
+      ],
+      "signatures": [
+        [
+          "software developer intern ai assisted developer stagiaire en developpement de logiciel developpement assiste par lia ete 2027",
+          "st laurent qc",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "trimble",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62799"
+      ],
+      "signatures": [
+        [
+          "production summer intern",
+          "richmond hill on applanix vaughan on accubid",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "fanduel",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62761"
+      ],
+      "signatures": [
+        [
+          "canada product intern",
+          "toronto on",
+          "2027-spring"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "fanduel",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62760"
+      ],
+      "signatures": [
+        [
+          "canada commercial intern winter",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "nvidia",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62632"
+      ],
+      "signatures": [
+        [
+          "software developer intern ai inference systems",
+          "toronto remote",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "nvidia",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62631"
+      ],
+      "signatures": [
+        [
+          "deep learning applied research intern",
+          "toronto",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "nvidia",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62633"
+      ],
+      "signatures": [
+        [
+          "deep learning software developer intern",
+          "toronto",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "marvell",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62773"
+      ],
+      "signatures": [
+        [
+          "model correlation si intern ms phd intern 2027",
+          "ottawa",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "tower research capital",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62623"
+      ],
+      "signatures": [
+        [
+          "stagiaire en developpement de logiciels ete 2027 software developer intern",
+          "montreal",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "squarepoint",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62499"
+      ],
+      "signatures": [
+        [
+          "intern software developer montreal 2027 employee intern",
+          "montreal",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "marvell",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62780"
+      ],
+      "signatures": [
+        [
+          "signal integrity intern ms 2027 intern",
+          "on toronto tor",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "wsp",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62638"
+      ],
+      "signatures": [
+        [
+          "intern highways and urban roads",
+          "winnipeg mb ca",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "cadence",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62555"
+      ],
+      "signatures": [
+        [
+          "analog mixed signal ic design intern stage intern en conception de ci analogiques signal mixte ete 2026",
+          "mount royal montreal",
+          "2026-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "stantec",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62511"
+      ],
+      "signatures": [
+        [
+          "geomatics intern",
+          "ottawa on ca",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "stantec",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/62515"
+      ],
+      "signatures": [
+        [
+          "water wastewater intern",
+          "winnipeg mb ca",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "pinterest",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/67221"
+      ],
+      "signatures": [
+        [
+          "software developer intern 2027 toronto",
+          "toronto on ca",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "inroad"
+      ]
+    },
+    {
+      "company": "impact ai",
+      "ids": [
+        "on1296"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19528/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "elemission",
+      "ids": [
+        "qc934"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19484/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "wavestorm technologies",
+      "ids": [
+        "on1294"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19483/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "nuclear promise x",
+      "ids": [
+        "on1293"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19468/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "surewx",
+      "ids": [
+        "on1291"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19465/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "raphael dynamics",
+      "ids": [
+        "on1290"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19464/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "fusion global business solutions",
+      "ids": [
+        "on1288"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19418/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "multiverse computing",
+      "ids": [
+        "on1099"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/14216/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "servisys",
+      "ids": [
+        "qc933"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19341/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "c f crozier associates",
+      "ids": [
+        "on1282"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19333/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "capela surfaces",
+      "ids": [
+        "on1281"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19332/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "capela surfaces",
+      "ids": [
+        "on1280"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19331/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "nixtem technologies",
+      "ids": [
+        "qc932"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19284/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "elemission",
+      "ids": [
+        "qc931"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19270/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "anonymous",
+      "ids": [
+        "on1279"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19256/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "plurilogic",
+      "ids": [
+        "qc929"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19156/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "cloudlead market intelligence",
+      "ids": [
+        "on1275"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19183/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "painsense solution",
+      "ids": [
+        "bc1052"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19181/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "painsense solution",
+      "ids": [
+        "bc1051"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19180/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "celayix",
+      "ids": [
+        "bc1049"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19178/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "munera intelligence",
+      "ids": [
+        "qc927"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19164/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "munera intelligence",
+      "ids": [
+        "qc926"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19163/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "munera intelligence",
+      "ids": [
+        "qc925"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19162/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "goodfact",
+      "ids": [
+        "on1274"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19140/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "taygram",
+      "ids": [
+        "qc923"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19136/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "swich",
+      "ids": [
+        "on1273"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19135/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "swich",
+      "ids": [
+        "on1272"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19134/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "anzko ca",
+      "ids": [
+        "qc922"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19132/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "tmadh tuap",
+      "ids": [
+        "on1271"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19125/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "tmadh tuap",
+      "ids": [
+        "on1270"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/19124/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "cco client care operations",
+      "ids": [
+        "qc921"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18790/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "recruitrise",
+      "ids": [
+        "on1268"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18717/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "easily moved equipment ulc eme",
+      "ids": [
+        "on1267"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18711/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "njord sentinel",
+      "ids": [
+        "qc918"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18680/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "advanced micro consulting inc amci",
+      "ids": [
+        "on1265"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18672/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "moulures transform",
+      "ids": [
+        "qc917"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18668/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "homni technologies",
+      "ids": [
+        "on1264"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18617/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "thinkon",
+      "ids": [
+        "on1262"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18594/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "thinkon",
+      "ids": [
+        "on1260"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18592/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "martini vispak",
+      "ids": [
+        "qc916"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18555/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "lite 1 bio",
+      "ids": [
+        "bc1044"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18523/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "fairfuture ai",
+      "ids": [
+        "on1256"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18514/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "fairfuture ai",
+      "ids": [
+        "on1255"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18513/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "swich",
+      "ids": [
+        "on1254"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18512/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "l original",
+      "ids": [
+        "qc912"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18355/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "engexa",
+      "ids": [
+        "on1252"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18341/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "centiro",
+      "ids": [
+        "qc909"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18294/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "s3nergy inc regeneau",
+      "ids": [
+        "qc908"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18312/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "next play ai",
+      "ids": [
+        "on1250"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/18291/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "mindaux",
+      "ids": [
+        "on1248"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17984/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "anonymous",
+      "ids": [
+        "on1246"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17904/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "darabase canada",
+      "ids": [
+        "on1244"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17843/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "ferrovial construction",
+      "ids": [
+        "on1245"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17863/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "anonymous",
+      "ids": [
+        "on1237"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17639/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "sampull technologies",
+      "ids": [
+        "on1235"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17569/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "activists of tomorrow",
+      "ids": [
+        "qc899"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17536/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "vive social marketing",
+      "ids": [
+        "bc1029"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17468/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "digital placemaking",
+      "ids": [
+        "on1227"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17454/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "halionix",
+      "ids": [
+        "on1226"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17436/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "solid structural",
+      "ids": [
+        "qc892"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17191/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "solid structural",
+      "ids": [
+        "qc893"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17192/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "undun longevity innovations",
+      "ids": [
+        "bc1021"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17311/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "dexterra group",
+      "ids": [
+        "yt018"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17088/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "dexterra group",
+      "ids": [
+        "yt017"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17087/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "dexterra group",
+      "ids": [
+        "on1213"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17086/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "jenga ai",
+      "ids": [
+        "on1212"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17063/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "ayata a",
+      "ids": [
+        "qc891"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/17028/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "jamais51",
+      "ids": [
+        "on1210"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16921/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "cwp energie",
+      "ids": [
+        "qc889"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16843/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "arbs innovations",
+      "ids": [
+        "on1207"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16809/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "limbus ai",
+      "ids": [
+        "bc1006"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16659/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "multiverse computing",
+      "ids": [
+        "on1193"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16448/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "multiverse computing",
+      "ids": [
+        "on1192"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16447/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "ygeoscience",
+      "ids": [
+        "bc1005"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16657/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "enabledtalent",
+      "ids": [
+        "on1197"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16569/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "entuitive workforce",
+      "ids": [
+        "on1195"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16526/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "photon iv",
+      "ids": [
+        "on1194"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16495/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "ainos ai",
+      "ids": [
+        "on1189"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16426/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "purple hydrogen",
+      "ids": [
+        "on1186"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16385/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "enabledtalent",
+      "ids": [
+        "on1185"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16374/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "el ghandour research labs",
+      "ids": [
+        "on1180"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16201/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "bruneau electrique",
+      "ids": [
+        "qc879"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16134/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "bruneau electrique",
+      "ids": [
+        "qc878"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/16133/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "multiverse computing",
+      "ids": [
+        "on1097"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/14190/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "link block",
+      "ids": [
+        "on1141"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/15398/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "kavodax",
+      "ids": [
+        "on1169"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/15940/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "anonymous",
+      "ids": [
+        "on1167"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/15915/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "nu programmatique",
+      "ids": [
+        "qc869"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/15793/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "elits canada",
+      "ids": [
+        "qc863"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/15559/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "changemaker collective",
+      "ids": [
+        "bc982"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/15263/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "orbit accountants",
+      "ids": [
+        "on1134"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/15081/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "mastercard",
+      "ids": [
+        "qc795"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/11901/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "mastercard",
+      "ids": [
+        "bc919"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/11903/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "mastercard ai garage",
+      "ids": [
+        "bc902"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/10701/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "mastercard ai garage",
+      "ids": [
+        "bc891"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/9895/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "mastercard ai garage",
+      "ids": [
+        "bc889"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/9893/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "mastercard ai garage",
+      "ids": [
+        "bc887"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/9891/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "lys intelligence",
+      "ids": [
+        "qc851"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/14816/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "walden saas solution",
+      "ids": [
+        "on1118"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/14753/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "eon labs",
+      "ids": [
+        "bc910"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/11175/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "bright health solutions society",
+      "ids": [
+        "bc972"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/14714/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "studio transversal",
+      "ids": [
+        "qc771"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/10290/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "stathera",
+      "ids": [
+        "qc808"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/12651/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "swiftest",
+      "ids": [
+        "on1093"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/14010/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "viion systems",
+      "ids": [
+        "bc954"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/14004/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "giraffe apps",
+      "ids": [
+        "on1087"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/13714/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "multiverse computing",
+      "ids": [
+        "on1085"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/13709/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "enerserv",
+      "ids": [
+        "qc830"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/13407/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "springborne canada",
+      "ids": [
+        "on1072"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/13393/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "atelier gris",
+      "ids": [
+        "qc825"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/13203/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "piwwop",
+      "ids": [
+        "qc820"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/13103/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "piwwop",
+      "ids": [
+        "qc816"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/13099/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "instrument metrologie canada",
+      "ids": [
+        "qc805"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/12310/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "asterquanta solutions",
+      "ids": [
+        "on999"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/11359/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "fiscal eye",
+      "ids": [
+        "bc916"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/11612/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "low power futures",
+      "ids": [
+        "on914"
+      ],
+      "urls": [
+        "https://webform.mitacs.ca/opportunity/9504/view"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "mitacs"
+      ]
+    },
+    {
+      "company": "multiverse computing",
+      "ids": [],
+      "urls": [
+        "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "world mechanics",
+      "ids": [],
+      "urls": [
+        "https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "hammond power solutions",
+      "ids": [],
+      "urls": [
+        "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5"
+      ],
+      "signatures": [
+        [
+          "simulation platform developer intern",
+          "guelph on",
+          "2027-winter"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "huawei",
+      "ids": [],
+      "urls": [
+        "https://huaweicanada.recruitee.com/o/intern-engineer-research"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "bmo",
+      "ids": [
+        "r260031954"
+      ],
+      "urls": [
+        "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Workforce-Analyst--Winter-2027--Co-op-Internship----8-Months_R260031954"
+      ],
+      "signatures": [
+        [
+          "workforce analyst intern",
+          "toronto on",
+          "2027-winter"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "analysis group",
+      "ids": [],
+      "urls": [
+        "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "canadian tire",
+      "ids": [],
+      "urls": [
+        "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743"
+      ],
+      "signatures": [
+        [
+          "business analyst intern",
+          "mississauga on",
+          "2027-winter"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "wayve",
+      "ids": [],
+      "urls": [
+        "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "soti",
+      "ids": [],
+      "urls": [
+        "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748"
+      ],
+      "signatures": [
+        [
+          "software developer intern",
+          "mississauga on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "wayve",
+      "ids": [],
+      "urls": [
+        "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d"
+      ],
+      "signatures": [
+        [
+          "spatial ai intern",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "bruce power",
+      "ids": [],
+      "urls": [
+        "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343"
+      ],
+      "signatures": [
+        [
+          "data analytics developer intern",
+          "on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "magna",
+      "ids": [],
+      "urls": [
+        "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "microsoft",
+      "ids": [],
+      "urls": [
+        "https://apply.careers.microsoft.com/careers/job/1970393557076203"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "georgian partners growth",
+      "ids": [],
+      "urls": [
+        "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228"
+      ],
+      "signatures": [
+        [
+          "physical ai and robotics intern",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "microsoft",
+      "ids": [],
+      "urls": [
+        "https://apply.careers.microsoft.com/careers/job/1970393557075474"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "huawei",
+      "ids": [],
+      "urls": [
+        "https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "soti",
+      "ids": [],
+      "urls": [
+        "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-XSight---May-2027---12-Months-_R10614"
+      ],
+      "signatures": [
+        [
+          "associate product manager intern",
+          "mississauga on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "soti",
+      "ids": [],
+      "urls": [
+        "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-Connect---May-2027---12-Months-_R10615"
+      ],
+      "signatures": [
+        [
+          "associate product manager intern",
+          "mississauga on",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "telus digital",
+      "ids": [],
+      "urls": [
+        "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2"
+      ],
+      "signatures": [
+        [
+          "software developer intern",
+          "vancouver bc",
+          "2027-summer"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "psp investments",
+      "ids": [],
+      "urls": [
+        "https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Intern--GenAI-and-Digital-Workplace--January---April-2027-_R5003"
+      ],
+      "signatures": [
+        [
+          "genai and digital workplace intern",
+          "montreal qc",
+          "2027-winter"
+        ]
+      ],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "astera labs",
+      "ids": [],
+      "urls": [
+        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729021005"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "astera labs",
+      "ids": [],
+      "urls": [
+        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728387005"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
+    },
+    {
+      "company": "acuity",
+      "ids": [],
+      "urls": [
+        "https://careers.acuityinc.com/job/Brossard-Stagiaire-d%C3%A9veloppement-mat%C3%A9riel-(hardware)-Qu%C3%A9b-J4Y-0C4/1433678100?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "seen",
+      "channel": "",
+      "sources": [
+        "canadiantech"
+      ]
     }
   ],
   "_version": 2,
   "_source_baselines": {
     "canadianlist": true,
-    "internlist": true
+    "internlist": true,
+    "inroad": true,
+    "mitacs": true,
+    "canadiantech": true
   }
 }
