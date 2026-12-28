@@ -57,6 +57,14 @@ jobs:
           key: mitacs-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: mitacs-v1-
 
+      - name: Restore bank posting details and cooldowns
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: .bank-cache
+          key: bank-details-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: bank-details-v1-
+
       - name: Run Canada Internship Notifier
         id: scan
         env:
@@ -65,7 +73,16 @@ jobs:
           INTERNLIST_MAX_AGE_HOURS: "48"
         run: |
           echo "before=${{ hashFiles('.mitacs-cache.json') }}" >> "$GITHUB_OUTPUT"
+          echo "banks=${{ hashFiles('.bank-cache/*.json') }}" >> "$GITHUB_OUTPUT"
           python notify_canada_interns.py
+
+      - name: Save changed bank posting details and cooldowns
+        if: always() && hashFiles('.bank-cache/*.json') != '' && hashFiles('.bank-cache/*.json') != steps.scan.outputs.banks
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: .bank-cache
+          key: bank-details-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Save updated Mitacs project descriptions
         if: always() && hashFiles('.mitacs-cache.json') != '' && hashFiles('.mitacs-cache.json') != steps.scan.outputs.before

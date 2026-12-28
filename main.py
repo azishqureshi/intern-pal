@@ -15,6 +15,7 @@ from utils import (
 )
 from watchers import amd, amazon, banks, canadianlist, cibc, google, internlist, scotiabank, shopify, simplifyjobs
 from watchers import canadiantech, inroad, mitacs
+from watchers.availability import temporary
 
 STATE_FILE = "state.json"
 
@@ -129,18 +130,22 @@ def _send_posting(posting: Posting, webhook_url: str) -> None:
     send_discord_webhook(webhook_url, title=title, description=description, url=posting.url, fields=fields)
 
 
-def run_all_watchers(failures=None, rate_limited=None) -> List[Posting]:
+def run_all_watchers(failures=None, unavailable=None) -> List[Posting]:
     postings: List[Posting] = []
     for name, fetcher in WATCHERS.items():
         try:
             watcher_postings = fetcher()
             postings.extend(watcher_postings)
+            if getattr(watcher_postings, 'partial', False) and unavailable is not None:
+                unavailable.append(name)
             print(f"{name}: {len(watcher_postings)} postings")
         except Exception as e:
             print(f"{name}: failed to fetch postings: {e}")
-            if (rate_limited is not None and isinstance(e, requests.HTTPError)
-                    and e.response is not None and e.response.status_code == 429):
-                rate_limited.append(name)
+            rate_limited = (isinstance(e, requests.HTTPError) and e.response is not None
+                            and e.response.status_code == 429)
+            if unavailable is not None and (rate_limited or (
+                    name in {'amd', 'cibc', 'rbc', 'bmo', 'td'} and temporary(e))):
+                unavailable.append(name)
             elif failures is not None:
                 failures.append(name)
     return postings
@@ -241,17 +246,21 @@ def main() -> None:
                 if not os.getenv(channel["webhook_env"]):
                     print(f"{channel['name']}: missing {channel['webhook_env']}, channel unavailable")
         failures = []
-        rate_limited = []
-        all_postings = run_all_watchers(failures, rate_limited)
+        unavailable = []
+        all_postings = run_all_watchers(failures, unavailable)
         process_postings(all_postings, ledger, dry_run=dry_run)
-        if rate_limited:
-            message = 'Rate limited until a future scan: ' + ', '.join(rate_limited)
+        missing = failures + unavailable
+        if missing:
+            message = (f'Partial scan: {len(missing)}/{len(WATCHERS)} sources unavailable or '
+                       f'incomplete: {", ".join(missing)}')
             if os.getenv('GITHUB_ACTIONS') == 'true':
                 print('::warning::' + message)
             else:
                 logging.warning(message)
-        if failures or len(rate_limited) == len(WATCHERS):
-            raise RuntimeError('Incomplete scan; failed sources: ' + ', '.join(failures + rate_limited))
+        else:
+            print(f'All {len(WATCHERS)} watchers returned without reported source failures')
+        if failures or len(missing) > len(WATCHERS) / 2:
+            raise RuntimeError('Incomplete scan; failed sources: ' + ', '.join(missing))
 
 
 if __name__ == "__main__":

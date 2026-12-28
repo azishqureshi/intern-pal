@@ -71,7 +71,7 @@ def amazon_job(req='10553947', title='Software Development Engineer Intern - Sum
 
 
 class WorkdayTests(unittest.TestCase):
-    @patch('watchers.workday.time.sleep')
+    @patch('watchers.availability.time.sleep')
     def test_each_bank_uses_details_and_filter(self, _sleep):
         for board in (cibc.BOARD, banks.RBC, banks.BMO, banks.TD):
             with self.subTest(board=board.source):
@@ -85,7 +85,7 @@ class WorkdayTests(unittest.TestCase):
                 self.assertEqual(result[0].term, '2027-summer')
                 self.assertEqual(session.post.call_args.kwargs['json']['appliedFacets'], board.facets)
 
-    @patch('watchers.workday.time.sleep')
+    @patch('watchers.availability.time.sleep')
     def test_pagination_and_overlapping_pages(self, _sleep):
         session = Mock()
         session.post.side_effect = [response({'total': 3, 'jobPostings': [wd_item(), wd_item('124')]}),
@@ -94,16 +94,18 @@ class WorkdayTests(unittest.TestCase):
         self.assertEqual(len(workday.fetch_board(cibc.BOARD, session)), 3)
         self.assertEqual([c.kwargs['json']['offset'] for c in session.post.call_args_list], [0, 2])
 
-    @patch('watchers.workday.time.sleep')
+    @patch('watchers.availability.time.sleep')
     def test_failed_detail_does_not_emit_unverified_summary(self, _sleep):
         session = Mock()
         session.post.return_value = response({'total': 2, 'jobPostings': [wd_item(), wd_item('124')]})
-        session.get.side_effect = [requests.Timeout(), response(wd_detail(cibc.BOARD, '124'))]
+        session.get.side_effect = [response(wd_detail(cibc.BOARD, '123')), requests.Timeout(),
+                                   requests.Timeout(), requests.Timeout()]
         with self.assertLogs('watchers.workday', 'WARNING'):
             result = workday.fetch_board(cibc.BOARD, session)
-        self.assertEqual([p.job_id for p in result], ['124'])
+        self.assertEqual([p.job_id for p in result], ['123'])
+        self.assertTrue(result.partial)
 
-    @patch('watchers.workday.time.sleep')
+    @patch('watchers.availability.time.sleep')
     def test_bad_schema_empty_truncated_and_repeated_page_fail(self, _sleep):
         for data in [{}, {'total': 1, 'jobPostings': []}]:
             session = Mock(); session.post.return_value = response(data)

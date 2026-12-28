@@ -4,6 +4,7 @@ import re
 import requests
 
 from models import Posting
+from watchers.availability import Client
 
 
 API = "https://careers.amd.com/api/jobs"
@@ -12,11 +13,11 @@ STUDENT = re.compile(r"\bintern\b|internship|\bco[-\s]?op\b|student", re.I)
 
 def fetch_postings(session=None):
     session = session or requests.Session()
+    client = Client("amd", retries=1)
     postings = []
     seen = set()
     for page in range(1, 101):
-        response = session.get(API, params={"country": "Canada", "limit": 100, "page": page}, timeout=25)
-        response.raise_for_status()
+        response = client.read(session.get, API, params={"country": "Canada", "limit": 100, "page": page})
         data = response.json()
         rows, total = data["jobs"], data["totalCount"]
         if not isinstance(rows, list) or not isinstance(total, int) or total < 0:

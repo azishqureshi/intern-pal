@@ -1,7 +1,6 @@
 """Public Workday CXS search and detail endpoints; shared by the bank boards."""
 import logging
 import re
-import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from collections import Counter
@@ -12,6 +11,9 @@ import requests
 
 from filtering import classify, extract_term, text
 from models import Posting
+from watchers import bank_sites
+from watchers.availability import Client, temporary
+from watchers.bank_cache import BankCache, DIRECTORY
 
 LOG = logging.getLogger(__name__)
 
@@ -72,22 +74,17 @@ def from_detail(board, data):
                    extract_term(title) or extract_term(desc))
 
 
-def fetch_board(board, session=None):
-    # Use the HTTP client's default headers. The previous generic browser
-    # header set received 429s on all four boards, including detail requests.
-    session = session or requests.Session()
-    results, seen = [], set()
-    rejected = Counter()
+def _listings(board, read):
+    seen = set()
     for query in board.searches:
         offset = 0
         query_seen = set()
         for _ in range(100):
-            response = session.post(board.api + "/jobs", timeout=25,
-                                    json={"appliedFacets": board.facets, "limit": 20,
-                                          "offset": offset, "searchText": query})
-            response.raise_for_status()
+            response = read(board.api + "/jobs", json={
+                "appliedFacets": board.facets, "limit": 20, "offset": offset, "searchText": query})
             data = response.json()
-            if not isinstance(data, dict) or not isinstance(data.get("jobPostings"), list) or not isinstance(data.get("total"), int):
+            if (not isinstance(data, dict) or not isinstance(data.get("jobPostings"), list)
+                    or type(data.get("total")) is not int or data["total"] < 0):
                 raise ValueError(f"{board.source}: unexpected Workday search schema")
             items = data["jobPostings"]
             if not items and offset < data["total"]:
@@ -100,32 +97,88 @@ def fetch_board(board, session=None):
                 page_paths.add(path)
                 if path in seen:
                     continue
-                # Only skip explicitly foreign single-location summaries; full
-                # details establish location and student/technical eligibility.
+                seen.add(path)
                 location = text(item.get("locationsText", ""))
                 if re.search(r"\b(?:united states|usa)\b", location) and "canada" not in location:
                     continue
-                time.sleep(0.15)
-                try:
-                    detail = session.get(board.api + path, timeout=25)
-                    detail.raise_for_status()
-                    posting = from_detail(board, detail.json())
-                    if posting:
-                        decision = classify(posting)
-                        if decision.accepted:
-                            results.append(posting)
-                        else:
-                            rejected[decision.reason] += 1
-                except (requests.RequestException, ValueError, TypeError, KeyError):
-                    LOG.warning("%s: detail unavailable; skipped %s (scan incomplete)", board.source, path)
+                yield board.api + path, item
             if items and page_paths <= query_seen:
                 raise ValueError(f"{board.source}: repeated Workday page")
             query_seen.update(page_paths)
-            seen.update(page_paths)
             offset += len(items)
             if offset >= data["total"]:
                 break
         else:
             raise ValueError(f"{board.source}: Workday pagination limit exceeded")
-    LOG.info("%s: reviewed %d listings; accepted %d; rejection reasons=%s", board.source, len(seen), len(results), dict(rejected))
+
+
+class BoardResults(list):
+    """Keep verified results when a feed became unavailable partway through."""
+    partial = False
+
+
+def _scan(board, session, client, cache, accepted, alternate):
+    def read(url, **kwargs):
+        return client.read(session.get if alternate else session.post, url, **kwargs)
+
+    listings = bank_sites.listings if alternate else _listings
+    hits = reviewed = 0
+    rejected = Counter()
+    try:
+        for url, item in listings(board, read):
+            data = cache.get(url, item)
+            cached = data is not None
+            if not cached:
+                try:
+                    response = client.read(session.get, url)
+                except requests.HTTPError as error:
+                    if error.response is not None and error.response.status_code in (404, 410):
+                        cache.entries.pop(url, None)
+                        continue
+                    raise
+                data = bank_sites.detail(response.text, item) if alternate else response.json()
+            else:
+                hits += 1
+            posting = from_detail(board, data)
+            reviewed += 1
+            if posting:
+                if not posting.title or not posting.description:
+                    raise ValueError(f'{board.source}: incomplete job detail')
+                if not alternate and not re.search(
+                        r'_' + re.escape(posting.job_id) + r'(?:-\d+)?$', unquote(url), re.I):
+                    raise ValueError(f'{board.source}: detail does not match listing')
+                if not cached:
+                    cache.put(url, item, data)
+                decision = classify(posting)
+                if decision.accepted:
+                    accepted.setdefault(posting.job_id, posting)
+                else:
+                    rejected[decision.reason] += 1
+    finally:
+        LOG.info('%s: requests=%d reviewed=%d cached=%d accepted=%d rejections=%s',
+                 client.name, client.count, reviewed, hits, len(accepted), dict(rejected))
+
+
+def fetch_board(board, session=None, cache_dir=None):
+    if session is None:
+        session = requests.Session()
+        cache_dir = cache_dir or DIRECTORY
+    cache = BankCache(cache_dir, board.source)
+    accepted = {}
+    results = BoardResults()
+    try:
+        for alternate in ([False, True] if board.source in ('rbc', 'bmo') else [False]):
+            name = board.source + (' careers' if alternate else ' Workday')
+            client = Client(name, cooldowns=cache.cooldowns)
+            try:
+                _scan(board, session, client, cache, accepted, alternate)
+                break
+            except requests.RequestException as error:
+                if not temporary(error):
+                    raise
+                results.partial = True
+                LOG.warning('%s unavailable (%s). Scan incomplete.', name, error)
+    finally:
+        cache.save()
+    results.extend(accepted.values())
     return results

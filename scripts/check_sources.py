@@ -17,6 +17,9 @@ def main():
     for name in args.sources or WATCHERS:
         try:
             postings = WATCHERS[name]()
+            if getattr(postings, 'partial', False):
+                failures += 1
+                print(f'{name}: PARTIAL scan, coverage incomplete', file=sys.stderr)
             print(f'{name}: {len(postings)} verified listings')
             for p in postings:
                 print(f'  {p.job_id or "-"} | {p.title} | {p.location} | {p.url}')
