@@ -120,6 +120,10 @@ def classify(posting: Posting) -> Decision:
     )
     if skills and (duties >= (1 if technical_title else 2) or prototype_developer):
         return Decision(True, "student placement with technical responsibilities in Canada")
+    if posting.source == 'mitacs':
+        evidence = _mitacs_evidence(title, desc)
+        if evidence:
+            return Decision(True, 'Technical research: ' + evidence)
     return Decision(False, "insufficient CS responsibility evidence")
 
 
@@ -129,3 +133,71 @@ def extract_term(value: str) -> str:
     pairs += [(season, year) for year, season in re.findall(
         r"\b(20\d{2})\s*[,/-]?\s*(winter|spring|summer|fall|autumn)\b", cleaned)]
     return ";".join(sorted({f"{year}-{season.replace('autumn', 'fall')}" for season, year in pairs}))
+
+
+def _mitacs_evidence(title, description):
+    """Look for technical work or expertise outside the partner's biography."""
+    body = description.split('describe the project', 1)[-1]
+    objectives, _, expertise = body.partition('required expertise')
+    implementation = re.search(
+        r'\b(?:build|develop|implement|design|integrat|deploy|creat|configur|train|'
+        r'fine.tun|optimi[sz]|test|validat|automate|prototype)\w*\b[^.;]{0,80}?\b'
+        r'(?:software|web applications?|mobile apps?|apis?|algorithms?|database schemas?|'
+        r'(?:data|etl|ci/cd) pipelines?|cloud infrastructure|microservices|firmware|'
+        r'embedded systems?|iot devices?|robotic systems?|sensor networks?|'
+        r'(?:machine learning|ml|deep learning|ai|predictive|computer vision) models?|'
+        r'neural networks?|llms?|large language models?|ai agents?|'
+        r'intrusion detection|automated tests?|security controls?)\b', objectives)
+    if implementation and not re.search(
+            r'\b(?:inside|literature review|integrated into|marketing|sales|promote|go.to.market|market research|business plan)\b',
+            implementation[0]):
+        return implementation[0]
+
+    # Workflow adoption needs both hands-on integration and applied methods.
+    workflow = re.search(
+        r'\b(?:integrat|configur|deploy|implement|creat|automat|build|develop)\w*'
+        r'[^.;]{0,50}\b(?:ai tools?|ai workflows?|llm applications?|'
+        r'business process automation|automated workflows?)\b', objectives)
+    if workflow and re.search(r'prompt(?:ing| design| engineering)|workflow design|'
+                              r'process mapping|low.code development|user acceptance testing', body):
+        return workflow[0]
+
+    methods = set(re.findall(
+        r'\b(?:machine learning|deep learning|computer vision|neural networks?|'
+        r'natural language processing|reinforcement learning|generative ai|'
+        r'large language models?|llms?|gpu programming|computational (?:modeling|modelling|methods)|'
+        r'data (?:engineering|processing|analytics|pipelines?)|signal processing|'
+        r'image processing|predictive analytics|algorithm(?:s| development| optimization)|'
+        r'cybersecurity|penetration testing|embedded systems?|robotics|iot|'
+        r'devops|cloud computing|database management|systems integration|'
+        r'software (?:engineering|testing|development)|process automation|data architecture|'
+        r'data integration|api.based integration|3d reconstruction|web development|'
+        r'systems programming|networking protocols|low.code prototype|ui development|'
+        r'statistical modelling|statistical modeling|computational simulation|'
+        r'analyse de donnees|automatisation|prediction conforme|'
+        r'modelisation mathematique|modelisation statistique|developpement logiciel|'
+        r'developpement web|bases? de donnees|traitement du langage naturel|'
+        r'vision par ordinateur|apprentissage (?:automatique|profond)|'
+        r'reconnaissance optique de caracteres|traitement d.images|genie logiciel)\b', body))
+    tools = set(re.findall(
+        r'\b(?:python|c\+\+|c#|java|javascript|typescript|rust|sql|matlab|cuda|'
+        r'pytorch|tensorflow|scikit.learn|opencv|kubernetes|docker|aws|azure|'
+        r'spark|postgresql|mongodb|react|apis?|ros2?|arduino|fpga|programming|'
+        r'visual basic|sparql|power automate|rpa)(?=\W|$)', body))
+    # Mentions of the product's stack alone don't qualify commercial research.
+    if re.search(r'\b(?:commercialization|market research|product management|'
+                 r'go.to.market|sales|marketing|business strategy)\b', title):
+        return ''
+    if methods and tools:
+        return ', '.join(sorted(methods)) + ' with ' + ', '.join(sorted(tools))
+    if len(methods - {'analyse de donnees'}) >= 2 and any(method in expertise for method in methods):
+        return ', '.join(sorted(methods))
+    if re.search(r'\b(?:database|databases)\b', objectives) and re.search(
+            r'\b(?:sql|schema|relational|postgresql|mongodb|nosql)\b', body):
+        return 'database implementation using relational or NoSQL methods'
+    languages = tools & {'python', 'c++', 'c#', 'java', 'javascript', 'typescript', 'rust', 'sql', 'visual basic'}
+    if len(languages) >= 2 and re.search(r'\b(?:pandas|numpy|visual studio|node.js|django|spring boot)\b', expertise):
+        return 'Development stack with ' + ', '.join(sorted(languages))
+    if len(tools) >= 3 and re.search(r'programming|coding|development|computational', expertise):
+        return ', '.join(sorted(tools))
+    return ''

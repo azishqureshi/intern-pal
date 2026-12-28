@@ -49,13 +49,31 @@ jobs:
       - name: Run offline regression tests
         run: python -m unittest discover -s tests -v
 
+      - name: Restore Mitacs project descriptions
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: .mitacs-cache.json
+          key: mitacs-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: mitacs-v1-
+
       - name: Run Canada Internship Notifier
+        id: scan
         env:
           DISCORD_WEBHOOK_GENERAL: ${{ secrets.DISCORD_WEBHOOK_GENERAL }}
           MAX_AGE_DAYS_GENERAL: "0"
           INTERNLIST_MAX_AGE_HOURS: "48"
         run: |
+          echo "before=${{ hashFiles('.mitacs-cache.json') }}" >> "$GITHUB_OUTPUT"
           python notify_canada_interns.py
+
+      - name: Save updated Mitacs project descriptions
+        if: always() && hashFiles('.mitacs-cache.json') != '' && hashFiles('.mitacs-cache.json') != steps.scan.outputs.before
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: .mitacs-cache.json
+          key: mitacs-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Commit & push state.json (if changed)
         if: always()

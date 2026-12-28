@@ -14,6 +14,7 @@ from utils import (
     send_discord_webhook,
 )
 from watchers import amd, amazon, banks, canadianlist, cibc, google, internlist, scotiabank, shopify, simplifyjobs
+from watchers import canadiantech, inroad, mitacs
 
 STATE_FILE = "state.json"
 
@@ -30,11 +31,14 @@ WATCHERS = {
     "amazon": amazon.fetch_postings,
     "canadianlist": canadianlist.fetch_postings,
     "internlist": internlist.fetch_postings,
+    "inroad": inroad.fetch_postings,
+    "mitacs": mitacs.fetch_postings,
+    "canadiantech": canadiantech.fetch_postings,
 }
 
 # Curated lists provide summary rows; full-description checks apply to employer
 # adapters. AMD retains its original source-specific checks.
-CURATED_SOURCES = {"simplifyjobs", "canadianlist", "internlist"}
+CURATED_SOURCES = {"simplifyjobs", "canadianlist", "internlist", "inroad", "canadiantech"}
 
 CHANNELS = [
     {
@@ -87,7 +91,7 @@ def _posting_matches_channel(posting: Posting, channel: Dict) -> bool:
         return False
 
     max_age_days = _get_max_age_days(channel)
-    if posting.source == 'canadianlist' and not canadianlist.is_recent(posting, max_age_days):
+    if posting.source in ('canadianlist', 'inroad', 'canadiantech') and not canadianlist.is_recent(posting, max_age_days):
         return False
     if max_age_days is not None and posting.age is not None:
         if not is_age_within_days(posting.age, max_age_days):
@@ -145,7 +149,7 @@ def run_all_watchers(failures=None, rate_limited=None) -> List[Posting]:
 def process_postings(all_postings, ledger, dry_run=False):
     """Group first so a verified official listing can supply the application URL."""
     internlist_initialized = ledger.state.get('_source_baselines', {}).get('internlist', False)
-    for source in ('canadianlist', 'internlist'):
+    for source in ('canadianlist', 'internlist', 'inroad', 'mitacs', 'canadiantech'):
         remembered = ledger.baseline_source(source, all_postings)
         if remembered is not None:
             prefix = 'DRY RUN ' if dry_run else ''
