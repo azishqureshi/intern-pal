@@ -23187,13 +23187,19 @@
           "data analyst intern",
           "toronto on",
           "2027-summer"
+        ],
+        [
+          "intern data analyst personal banking 4 8 12 months",
+          "toronto on",
+          "2027-summer"
         ]
       ],
       "status": "seen",
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -23430,6 +23436,11 @@
           "technology operations developer intern software developer",
           "montreal qc",
           "2027-summer"
+        ],
+        [
+          "intern opportunities technology operations software developer 8 12 months",
+          "toronto on montreal qc calgary ab halifax ns vancouver bc",
+          "2027-summer"
         ]
       ],
       "status": "sent",
@@ -23437,7 +23448,8 @@
       "sources": [
         "simplifyjobs",
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -23485,6 +23497,11 @@
           "software developer intern",
           "toronto on",
           "2027-summer"
+        ],
+        [
+          "intern opportunities rbc borealis software developer 4 8 months",
+          "toronto on",
+          "2027-summer"
         ]
       ],
       "status": "sent",
@@ -23492,7 +23509,8 @@
       "sources": [
         "simplifyjobs",
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -23659,13 +23677,19 @@
           "machine learning software developer intern",
           "toronto on",
           "2027-summer"
+        ],
+        [
+          "intern opportunities rbc borealis machine learning software developer 4 8 months",
+          "toronto on vancouver bc",
+          "2027-summer"
         ]
       ],
       "status": "seen",
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -24437,13 +24461,19 @@
           "data analyst intern",
           "toronto on",
           "2027-summer"
+        ],
+        [
+          "intern data analyst commercial banking",
+          "toronto on",
+          "2027-summer"
         ]
       ],
       "status": "seen",
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -24718,6 +24748,11 @@
           "quantitative technology services intern software developer",
           "montreal qc",
           "2027-summer"
+        ],
+        [
+          "capital markets qts software developer montreal 4 months",
+          "montreal qc",
+          "2027-summer"
         ]
       ],
       "status": "sent",
@@ -24725,7 +24760,8 @@
       "sources": [
         "simplifyjobs",
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -24742,6 +24778,11 @@
           "quantitative technology services intern",
           "toronto on",
           "2027-summer"
+        ],
+        [
+          "intern opportunities capital markets qts software developer 4 months",
+          "toronto on",
+          "2027-summer"
         ]
       ],
       "status": "sent",
@@ -24749,7 +24790,8 @@
       "sources": [
         "simplifyjobs",
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -24766,6 +24808,11 @@
           "ai developer intern",
           "toronto on",
           "2027-summer"
+        ],
+        [
+          "hr ai developer intern 4 months",
+          "toronto on",
+          "2027-summer"
         ]
       ],
       "status": "sent",
@@ -24773,7 +24820,8 @@
       "sources": [
         "simplifyjobs",
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -25377,13 +25425,19 @@
           "data scientist intern",
           "toronto on",
           "2027-summer"
+        ],
+        [
+          "ecco data scientist intern 4 months",
+          "toronto on",
+          "2027-summer"
         ]
       ],
       "status": "seen",
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -25773,6 +25827,11 @@
           "capital markets intern qts software developer",
           "bedford ns",
           "2027-summer"
+        ],
+        [
+          "intern opportunities capital markets qts software developer 4 months halifax",
+          "bedford ns",
+          "2027-summer"
         ]
       ],
       "status": "seen",
@@ -25780,7 +25839,8 @@
       "sources": [
         "simplifyjobs",
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -26153,7 +26213,8 @@
       "sources": [
         "simplifyjobs",
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "rbc"
       ]
     },
     {
@@ -28598,6 +28659,11 @@
         [
           "deep learning software developer intern",
           "toronto",
+          "2027-summer"
+        ],
+        [
+          "deep learning software developer intern",
+          "2 locations",
           "2027-summer"
         ]
       ],
