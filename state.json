@@ -6746,7 +6746,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -7063,7 +7064,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -7188,7 +7190,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -7266,7 +7269,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -7286,7 +7290,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -10427,7 +10432,8 @@
       ],
       "urls": [
         "https://www.google.com/about/careers/applications/jobs/results/104405499448828614",
-        "https://www.google.com/about/careers/applications/jobs/results/104405499448828614-student-researcher-bsms-wintersummer-2027?location=Canada&q=student+researcher"
+        "https://www.google.com/about/careers/applications/jobs/results/104405499448828614-student-researcher-bsms-wintersummer-2027?location=Canada&q=student+researcher",
+        "https://www.google.com/about/careers/applications/jobs/results/104405499448828614-student-researcher-bsms-wintersummer-2027"
       ],
       "signatures": [
         [
@@ -10440,7 +10446,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "google"
       ]
     },
     {
@@ -11253,19 +11260,26 @@
         "114416552819729094"
       ],
       "urls": [
-        "https://www.google.com/about/careers/applications/jobs/results/114416552819729094-student-researcher-bsms-wintersummer-2027?location=Canada&q=student+researcher"
+        "https://www.google.com/about/careers/applications/jobs/results/114416552819729094-student-researcher-bsms-wintersummer-2027?location=Canada&q=student+researcher",
+        "https://www.google.com/about/careers/applications/jobs/results/114416552819729094-student-researcher-bsms-wintersummer-2027"
       ],
       "signatures": [
         [
           "intern researcher bs ms winter",
           "montreal qc",
           "2027-summer"
+        ],
+        [
+          "intern researcher bs ms winter",
+          "waterloo on toronto on",
+          "2027-summer"
         ]
       ],
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "google"
       ]
     },
     {
@@ -18003,7 +18017,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -19992,7 +20007,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -20227,7 +20243,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -22199,7 +22216,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -22463,7 +22481,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -23211,7 +23230,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -23240,7 +23260,8 @@
       "sources": [
         "canadianlist",
         "canadiantech",
-        "rbc"
+        "rbc",
+        "simplifyjobs"
       ]
     },
     {
@@ -23666,7 +23687,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -23730,7 +23752,8 @@
       "sources": [
         "canadianlist",
         "canadiantech",
-        "rbc"
+        "rbc",
+        "simplifyjobs"
       ]
     },
     {
@@ -23802,7 +23825,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -23822,7 +23846,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -23842,7 +23867,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -23889,7 +23915,8 @@
       "company": "mackenzie investments",
       "ids": [],
       "urls": [
-        "https://careersen-mackenzieinvestments.icims.com/jobs/6750/summer-intern-2027---data-engineering-intern-%28pod-data-enablement%29/job?in_iframe=1"
+        "https://careersen-mackenzieinvestments.icims.com/jobs/6750/summer-intern-2027---data-engineering-intern-%28pod-data-enablement%29/job?in_iframe=1",
+        "https://careersen-mackenzieinvestments.icims.com/jobs/6750/summer-intern-2027---data-engineering-intern-(pod-data-enablement)/job?in_iframe=1"
       ],
       "signatures": [],
       "status": "discovered",
@@ -24514,7 +24541,8 @@
       "sources": [
         "canadianlist",
         "canadiantech",
-        "rbc"
+        "rbc",
+        "simplifyjobs"
       ]
     },
     {
@@ -25281,7 +25309,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -25319,13 +25348,21 @@
     },
     {
       "company": "scotiabank",
-      "ids": [],
+      "ids": [
+        "282201"
+      ],
       "urls": [
-        "https://jobs.scotiabank.com/job/608957617?ats=successfactors"
+        "https://jobs.scotiabank.com/job/608957617?ats=successfactors",
+        "https://jobs.scotiabank.com/job/608957617"
       ],
       "signatures": [
         [
           "technology analysis intern",
+          "toronto on",
+          "2027-summer"
+        ],
+        [
+          "canadian banking technology analysis intern",
           "toronto on",
           "2027-summer"
         ]
@@ -25334,7 +25371,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "scotiabank"
       ]
     },
     {
@@ -25354,7 +25392,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -25426,7 +25465,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -25449,7 +25489,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -25478,7 +25519,8 @@
       "sources": [
         "canadianlist",
         "canadiantech",
-        "rbc"
+        "rbc",
+        "simplifyjobs"
       ]
     },
     {
@@ -25501,7 +25543,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -25816,7 +25859,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -25838,7 +25882,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -26103,7 +26148,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -26120,7 +26166,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -26161,7 +26208,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "bmo"
+        "bmo",
+        "simplifyjobs"
       ]
     },
     {
@@ -26572,7 +26620,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -27319,7 +27368,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -27356,7 +27406,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -27429,7 +27480,8 @@
       "channel": "",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -27626,7 +27678,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -28273,7 +28326,8 @@
       "channel": "general",
       "sources": [
         "canadianlist",
-        "canadiantech"
+        "canadiantech",
+        "simplifyjobs"
       ]
     },
     {
@@ -28415,7 +28469,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -28454,7 +28509,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -28558,7 +28614,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -28591,7 +28648,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-23"
     },
     {
       "company": "td synnex",
@@ -28610,7 +28668,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-23"
     },
     {
       "company": "rbc",
@@ -28629,7 +28688,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-22"
     },
     {
       "company": "rbc",
@@ -28648,7 +28708,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-22"
     },
     {
       "company": "chubb",
@@ -28667,7 +28728,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-22"
     },
     {
       "company": "rbc",
@@ -28686,7 +28748,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-17"
     },
     {
       "company": "fanduel",
@@ -28705,7 +28768,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-16"
     },
     {
       "company": "superhuman",
@@ -28724,7 +28788,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-16"
     },
     {
       "company": "rbc",
@@ -28743,7 +28808,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-15"
     },
     {
       "company": "hpe",
@@ -28762,7 +28828,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-11"
     },
     {
       "company": "capital one",
@@ -28781,13 +28848,15 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-11"
     },
     {
       "company": "capital one",
       "ids": [],
       "urls": [
-        "https://www.the-inroad.com/apply/66016"
+        "https://www.the-inroad.com/apply/66016",
+        "https://jobright.ai/jobs/info/6b1ab8ed5eb9f35750a96f61"
       ],
       "signatures": [
         [
@@ -28799,8 +28868,10 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "inroad"
-      ]
+        "inroad",
+        "internlist"
+      ],
+      "inroad_opening": "2026-12-11"
     },
     {
       "company": "hewlett packard enterprise",
@@ -28819,7 +28890,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-11"
     },
     {
       "company": "trimble",
@@ -28838,7 +28910,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-04"
     },
     {
       "company": "fanduel",
@@ -28857,7 +28930,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-02"
     },
     {
       "company": "fanduel",
@@ -28876,7 +28950,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-02"
     },
     {
       "company": "nvidia",
@@ -28895,7 +28970,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-02"
     },
     {
       "company": "nvidia",
@@ -28914,7 +28990,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-02"
     },
     {
       "company": "nvidia",
@@ -28938,7 +29015,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-02"
     },
     {
       "company": "marvell",
@@ -28957,7 +29035,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-12-01"
     },
     {
       "company": "tower research capital",
@@ -28976,7 +29055,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-11-30"
     },
     {
       "company": "squarepoint",
@@ -28995,7 +29075,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-11-30"
     },
     {
       "company": "marvell",
@@ -29014,7 +29095,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-11-28"
     },
     {
       "company": "wsp",
@@ -29033,7 +29115,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-11-26"
     },
     {
       "company": "cadence",
@@ -29052,7 +29135,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-11-28"
     },
     {
       "company": "stantec",
@@ -29071,7 +29155,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-11-09"
     },
     {
       "company": "stantec",
@@ -29090,7 +29175,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-10-06"
     },
     {
       "company": "pinterest",
@@ -29109,7 +29195,8 @@
       "channel": "",
       "sources": [
         "inroad"
-      ]
+      ],
+      "inroad_opening": "2026-10-01"
     },
     {
       "company": "impact ai",
@@ -31215,7 +31302,8 @@
       "status": "seen",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31631,13 +31719,15 @@
       "company": "lactalis",
       "ids": [],
       "urls": [
-        "https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-%288-mois%29-Queb-J4G-2V2/1468422433?ats=successfactors"
+        "https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-%288-mois%29-Queb-J4G-2V2/1468422433?ats=successfactors",
+        "https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois)-Queb-J4G-2V2/1468422433?ats=successfactors"
       ],
       "signatures": [],
       "status": "sent",
       "channel": "general",
       "sources": [
-        "canadianlist"
+        "canadianlist",
+        "simplifyjobs"
       ]
     },
     {
@@ -31670,7 +31760,8 @@
       "company": "trans mountain",
       "ids": [],
       "urls": [
-        "https://careers.transmountain.com/job/Calgary-%C3%89tudiant%28e%29-d"
+        "https://careers.transmountain.com/job/Calgary-%C3%89tudiant%28e%29-d",
+        "https://careers.transmountain.com/job/Calgary-%C3%89tudiant(e)-d"
       ],
       "signatures": [],
       "status": "sent",
@@ -31742,7 +31833,36 @@
       "channel": "",
       "sources": [
         "canadianlist"
-      ]
+      ],
+      "employer_date": "Mon Dec 14 02:00:00 UTC 2026"
+    },
+    {
+      "company": "fours formerly suger",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b04ce232d88b678f1179ed5"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-29T10:02:05.682937+00:00"
+    },
+    {
+      "company": "q block computing",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/692efc3c4c474121999dba3b"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-29T10:02:05.682937+00:00"
     }
   ],
   "_version": 2,
