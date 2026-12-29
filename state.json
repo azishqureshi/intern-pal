@@ -31263,7 +31263,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31282,7 +31283,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31295,7 +31297,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31308,7 +31311,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31327,7 +31331,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31340,7 +31345,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31360,7 +31366,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31379,7 +31386,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31398,7 +31406,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31411,7 +31420,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31430,7 +31440,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31449,7 +31460,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31462,7 +31474,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31475,7 +31488,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31488,7 +31502,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31507,7 +31522,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31526,7 +31542,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31545,7 +31562,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31558,7 +31576,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31571,7 +31590,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
       ]
     },
     {
@@ -31590,7 +31610,138 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "canadiantech"
+        "canadiantech",
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "lactalis",
+      "ids": [],
+      "urls": [
+        "https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "lactalis",
+      "ids": [],
+      "urls": [
+        "https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-%288-mois%29-Queb-J4G-2V2/1468422433?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "mars discovery district",
+      "ids": [],
+      "urls": [
+        "https://marsdd.bamboohr.com/careers/141"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "trans mountain",
+      "ids": [],
+      "urls": [
+        "https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "trans mountain",
+      "ids": [],
+      "urls": [
+        "https://careers.transmountain.com/job/Calgary-%C3%89tudiant%28e%29-d"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "trans mountain",
+      "ids": [],
+      "urls": [
+        "https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "trans mountain",
+      "ids": [],
+      "urls": [
+        "https://careers.transmountain.com/job/Calgary-Indigenous-Relations,-Summer-Student-Albe/1291849547?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "arc resources",
+      "ids": [],
+      "urls": [
+        "https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "arc resources",
+      "ids": [],
+      "urls": [
+        "https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ]
+    },
+    {
+      "company": "arc resources",
+      "ids": [],
+      "urls": [
+        "https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "canadianlist"
       ]
     }
   ],
