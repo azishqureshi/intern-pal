@@ -21963,11 +21963,18 @@
         "r260032874"
       ],
       "urls": [
-        "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874"
+        "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
+        "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-1",
+        "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2"
       ],
       "signatures": [
         [
           "valuation product controls analyst intern",
+          "toronto on",
+          "2027-summer"
+        ],
+        [
+          "valuation product controls analyst intern 8 months",
           "toronto on",
           "2027-summer"
         ]
@@ -31886,7 +31893,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-29T16:02:21.014252+00:00",
       "sent_at": "2026-12-29T16:02:22.283962+00:00",
@@ -31902,7 +31910,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-29T16:02:21.014252+00:00",
       "sent_at": "2026-12-29T16:02:22.670405+00:00",
@@ -31918,7 +31927,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-29T16:02:21.014252+00:00",
       "sent_at": "2026-12-29T16:02:22.959463+00:00",
@@ -31934,7 +31944,8 @@
       "status": "sent",
       "channel": "general",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-29T16:02:21.014252+00:00",
       "sent_at": "2026-12-29T16:02:23.270311+00:00",
@@ -32041,6 +32052,86 @@
       "first_observed_at": "2026-12-29T18:02:12.327240+00:00",
       "sent_at": "2026-12-29T18:02:15.367571+00:00",
       "sent_source": "internlist"
+    },
+    {
+      "company": "omers",
+      "ids": [],
+      "urls": [
+        "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ],
+      "first_observed_at": "2026-12-29T22:02:22.176709+00:00",
+      "sent_at": "2026-12-29T22:02:23.744779+00:00",
+      "sent_source": "canadianlist"
+    },
+    {
+      "company": "turner townsend",
+      "ids": [],
+      "urls": [
+        "https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ],
+      "first_observed_at": "2026-12-29T22:02:22.176709+00:00",
+      "sent_at": "2026-12-29T22:02:24.051758+00:00",
+      "sent_source": "canadianlist"
+    },
+    {
+      "company": "pcl construction",
+      "ids": [],
+      "urls": [
+        "https://careers.pcl.com/job/Edmonton-Software-Developer-Student-AB/1461584400"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ],
+      "first_observed_at": "2026-12-29T22:02:22.176709+00:00",
+      "sent_at": "2026-12-29T22:02:24.779834+00:00",
+      "sent_source": "canadianlist"
+    },
+    {
+      "company": "pcl construction",
+      "ids": [],
+      "urls": [
+        "https://careers.pcl.com/job/Edmonton-Data-Science-Student-AB/1461612700"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ],
+      "first_observed_at": "2026-12-29T22:02:22.176709+00:00",
+      "sent_at": "2026-12-29T22:02:24.966853+00:00",
+      "sent_source": "canadianlist"
+    },
+    {
+      "company": "co operators",
+      "ids": [],
+      "urls": [
+        "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ],
+      "first_observed_at": "2026-12-29T22:02:22.176709+00:00",
+      "sent_at": "2026-12-29T22:02:25.139702+00:00",
+      "sent_source": "canadianlist"
     }
   ],
   "_version": 2,
