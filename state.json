@@ -31947,6 +31947,88 @@
         "internlist"
       ],
       "first_observed_at": "2026-12-29T16:02:21.014252+00:00"
+    },
+    {
+      "company": "co operators",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b33dc43cf95b79b8de63ad3"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-29T18:02:12.327240+00:00",
+      "sent_at": "2026-12-29T18:02:14.489272+00:00",
+      "sent_source": "internlist"
+    },
+    {
+      "company": "omers",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b33e76329124bfbce9bb9b0"
+      ],
+      "signatures": [
+        [
+          "intern full stack developer 4 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-29T18:02:12.327240+00:00",
+      "sent_at": "2026-12-29T18:02:14.902771+00:00",
+      "sent_source": "internlist"
+    },
+    {
+      "company": "omers",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b33e75ecf95b79b8de63fb0"
+      ],
+      "signatures": [
+        [
+          "intern software developer 4 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-29T18:02:12.327240+00:00",
+      "sent_at": "2026-12-29T18:02:15.115046+00:00",
+      "sent_source": "internlist"
+    },
+    {
+      "company": "omers",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b33e778cf95b79b8de63fbf"
+      ],
+      "signatures": [
+        [
+          "intern data developer analytics ai 8 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-29T18:02:12.327240+00:00",
+      "sent_at": "2026-12-29T18:02:15.367571+00:00",
+      "sent_source": "internlist"
     }
   ],
   "_version": 2,
