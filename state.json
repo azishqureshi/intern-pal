@@ -31863,6 +31863,90 @@
         "internlist"
       ],
       "first_observed_at": "2026-12-29T10:02:05.682937+00:00"
+    },
+    {
+      "company": "omers",
+      "ids": [],
+      "urls": [
+        "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-29T16:02:21.014252+00:00",
+      "sent_at": "2026-12-29T16:02:22.283962+00:00",
+      "sent_source": "simplifyjobs"
+    },
+    {
+      "company": "omers",
+      "ids": [],
+      "urls": [
+        "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-29T16:02:21.014252+00:00",
+      "sent_at": "2026-12-29T16:02:22.670405+00:00",
+      "sent_source": "simplifyjobs"
+    },
+    {
+      "company": "omers",
+      "ids": [],
+      "urls": [
+        "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-29T16:02:21.014252+00:00",
+      "sent_at": "2026-12-29T16:02:22.959463+00:00",
+      "sent_source": "simplifyjobs"
+    },
+    {
+      "company": "omers",
+      "ids": [],
+      "urls": [
+        "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-29T16:02:21.014252+00:00",
+      "sent_at": "2026-12-29T16:02:23.270311+00:00",
+      "sent_source": "simplifyjobs"
+    },
+    {
+      "company": "ridgetech automation",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b33c6a28c97ce6de2976536"
+      ],
+      "signatures": [
+        [
+          "integrated software specialist intern",
+          "cambridge on",
+          "2027-spring"
+        ]
+      ],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-29T16:02:21.014252+00:00"
     }
   ],
   "_version": 2,
