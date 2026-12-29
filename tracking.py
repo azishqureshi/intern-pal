@@ -36,7 +36,7 @@ def company_name(value):
     return cleaned
 
 
-def canonical_url(value):
+def canonical_url(value, *, delivery=False):
     u = urlsplit((value or '').replace('&amp;', '&').strip())
     if u.scheme not in ('https', 'http') or not u.netloc:
         return ''
@@ -44,6 +44,9 @@ def canonical_url(value):
              if not k.lower().startswith('utm_') and k.lower() not in
              {'ref', 'source', 'src', 'referrer', 'gh_src', 'lang', 'locale', 'trackingid'}]
     path = u.path.rstrip('/')
+    if delivery:
+        return urlunsplit((u.scheme, u.netloc, u.path, urlencode(query), u.fragment))
+    path = path.replace('%28', '(').replace('%29', ')')
     if u.netloc.lower() == 'jobs.scotiabank.com':
         match = re.search(r'/job/.*/(\d+)$', path)
         if match:
@@ -135,6 +138,27 @@ def identity(posting):
             'signatures': [signature] if all(signature) and signature[1] not in ('unknown', 'remote') else []}
 
 
+def _posting_keys(urls):
+    """Compare stable posting IDs only within the same provider and tenant."""
+    keys = {}
+    for url in urls:
+        u = urlsplit(url)
+        host = u.hostname or ''
+        if host in ('jobs.smartrecruiters.com', 'jobs.lever.co', 'jobs.ashbyhq.com'):
+            pattern = (r'/([^/]+)/(\d+)(?:-|/|$)' if host == 'jobs.smartrecruiters.com'
+                       else r'/([^/]+)/([a-f0-9-]{36})(?:/|$)')
+            match = re.match(pattern, u.path, re.I)
+            if match:
+                keys.setdefault((host, match[1].lower()), set()).add(match[2].rstrip('-'))
+        elif host.endswith('.eightfold.ai') or host in ('www.the-inroad.com', 'the-inroad.com'):
+            match = re.search(r'/(?:job|apply)/(\d+)(?:/|$)', u.path)
+            if match:
+                keys.setdefault(host, set()).add(match[1])
+        elif host.endswith('.myworkdayjobs.com') and url_req_id(url):
+            keys.setdefault(host, set()).add(url_req_id(url))
+    return keys
+
+
 def same_job(a, b):
     if a['company'] and b['company'] and a['company'] != b['company']:
         return False
@@ -144,9 +168,20 @@ def same_job(a, b):
     if set(a['urls']) & set(b['urls']):
         return True
     if a['company'] and a['company'] == b['company']:
+        # Older Canadian List entries may have encoded parentheses or
+        # omitted the query on a SuccessFactors posting.
+        for old in a['urls']:
+            for new in b['urls']:
+                old_key = old.replace('%28', '(').replace('%29', ')')
+                if old_key.removesuffix('?ats=successfactors') == new.removesuffix('?ats=successfactors'):
+                    return True
+    if a['company'] and a['company'] == b['company']:
         if set(a['ids']) & set(b['ids']):
             return True
-        return any(s in b['signatures'] for s in a['signatures'])
+        if not any(s in b['signatures'] for s in a['signatures']):
+            return False
+        left, right = _posting_keys(a['urls']), _posting_keys(b['urls'])
+        return not any(left[k].isdisjoint(right[k]) for k in left.keys() & right.keys())
     return False
 
 

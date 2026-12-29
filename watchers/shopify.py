@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 
 from filtering import STUDENT, classify, extract_term, text
 from models import Posting
+from watchers.availability import ScanResults
 
 BASE = 'https://www.shopify.com'
 INDEX = BASE + '/careers/jobs'
@@ -84,7 +85,7 @@ def fetch_postings(session=None):
         url = urljoin(BASE, a['href']).split('?')[0]
         if urlsplit(url).netloc in ('www.shopify.com', 'shopify.com') and JOB_PATH.search(urlsplit(url).path):
             urls.add(BASE + urlsplit(url).path)
-    postings = []
+    postings = ScanResults()
     rejected = Counter()
     for url in sorted(urls):
         try:
@@ -100,6 +101,7 @@ def fetch_postings(session=None):
                 rejected[decision.reason] += 1
                 LOG.info('shopify: rejected %s: %s', p.title, decision.reason)
         except (requests.RequestException, ValueError):
+            postings.partial = True
             logging.warning('shopify: detail unavailable (scan incomplete): %s', url)
     LOG.info('shopify: reviewed %d candidate links; accepted %d; rejection reasons=%s',
              len(urls), len(postings), dict(rejected))

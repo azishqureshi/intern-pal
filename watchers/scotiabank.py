@@ -2,14 +2,15 @@
 import logging
 import re
 import time
-from datetime import datetime, timezone
 from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
 
 from filtering import classify, extract_term
+from freshness import expired
 from models import Posting
+from watchers.availability import ScanResults
 
 BASE = 'https://jobs.scotiabank.com'
 SEARCH = BASE + '/go/Student-&-New-Grad-Jobs/2298417/'
@@ -23,8 +24,7 @@ def parse_detail(html, url):
     def prop(name):
         tag = soup.select_one(f'[itemprop="{name}"]')
         return tag.get('content', tag.get_text(' ', strip=True)) if tag else ''
-    expires = prop('validThrough')[:10]
-    if expires and expires < datetime.now(timezone.utc).date().isoformat():
+    if expired(prop('validThrough')):
         return None
     description = desc.get_text(' ', strip=True)
     req = re.search(r'Requisition ID:\s*(\d+)', description, re.I)
@@ -42,7 +42,8 @@ def parse_detail(html, url):
 
 def fetch_postings(session=None):
     session = session or requests.Session()
-    postings, seen = [], set()
+    postings, seen = ScanResults(), set()
+    rejected = 0
     offset = 0
     for _ in range(40):
         response = session.get(SEARCH + (f'{offset}/' if offset else ''), timeout=25)
@@ -51,12 +52,12 @@ def fetch_postings(session=None):
         label = soup.select_one('.paginationLabel')
         match = re.search(r'Results\s+([\d,]+)\s*[–-]\s*([\d,]+)\s+of\s+([\d,]+)', label.get_text(' ', strip=True) if label else '')
         if not match:
-            if 'There are currently no open positions' in soup.get_text(' ', strip=True):
+            if offset == 0 and 'There are currently no open positions' in soup.get_text(' ', strip=True):
                 return []
             raise ValueError('Scotiabank missing pagination count')
         start, end, total = [int(v.replace(',', '')) for v in match.groups()]
         paths = {a['href'] for a in soup.select('a.jobTitle-link[href]')}
-        if not paths or paths <= seen or start != offset + 1:
+        if not paths or len(paths - seen) != end - start + 1 or start != offset + 1:
             raise ValueError('Scotiabank incomplete/repeated search page')
         foreign = set()
         for row in soup.select('tr.data-row'):
@@ -77,10 +78,14 @@ def fetch_postings(session=None):
                 p = parse_detail(detail.text, url)
                 if p and classify(p).accepted:
                     postings.append(p)
+                else:
+                    rejected += 1
             except (requests.RequestException, ValueError):
+                postings.partial = True
                 logging.warning('scotiabank: detail unavailable (scan incomplete): %s', path)
         seen.update(paths)
         if end >= total:
+            logging.info('scotiabank: listed=%d rejected_or_expired=%d', len(seen), rejected)
             return postings
         offset = end
     raise ValueError('Scotiabank pagination limit exceeded')

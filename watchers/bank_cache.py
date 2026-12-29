@@ -15,6 +15,9 @@ def fingerprint(summary):
     fields = {k: summary.get(k) for k in (
         'title', 'locationsText', 'bulletFields', 'timeType', 'remoteType',
         'jobId', 'location', 'postedDate', 'applyUrl', 'type', 'multi_location')}
+    for key in ('postingEndDate', 'endDate', 'canApply', 'posted'):
+        if key in summary:
+            fields[key] = summary[key]
     return hashlib.sha256(json.dumps(fields, sort_keys=True).encode()).hexdigest()
 
 

@@ -56,6 +56,8 @@ def canadian_location(location: str, description: str = "") -> bool:
         return True
     if re.search(r"\b(?:united states|usa|california)\b", loc):
         return False
+    if re.fullmatch(r"(?:on|bc|qc|ab|mb|nb|nl|ns|nt|nu|pe|sk|yt),\s*ca", loc):
+        return True
     if re.search(r"\bca[-, ]+(?:on|bc|qc|ab|mb|nb|nl|ns|nt|nu|pe|sk|yt)\b", loc):
         return True
     if re.search(r"[, (]\s*(?:on|bc|qc|ab|mb|nb|nl|ns|nt|nu|pe|sk|yt)(?:\b|[,)])", loc):
@@ -104,12 +106,25 @@ def classify(posting: Posting) -> Decision:
     if not desc:
         return Decision(False, "missing description")
     technical_title = bool(re.search(TECH_ROLE, title))
-    if re.search(BUSINESS_ROLE, title) and not technical_title:
+    # A technical assignment can be buried under a broad student title.
+    # Require the work itself and the corresponding tools, even when preferred.
+    systems = re.search(r'\bbusiness systems? analyst\b', title) and re.search(
+        r'\b(?:implement|build|develop|configure)\w*\b[^.;]{0,60}\b(?:automated workflows?|apis?|system integrations?)\b', desc)
+    if re.search(BUSINESS_ROLE, title) and not (technical_title or systems):
         return Decision(False, "non-CS primary role")
     if re.search(r"\b(?:marketing|human resources|retail banking|investment banking)\b", category) and not technical_title:
         return Decision(False, "non-CS category")
     duties = sum(bool(re.search(pattern, desc)) for pattern in DUTIES)
     skills = bool(re.search(SKILLS, desc))
+    if posting.source != 'mitacs' and skills:
+        analytics = (re.search(r'\b(?:analytics|analysis|data analyst)\b', title)
+                     and re.search(r'\b(?:develop|build|design)\w*\b[^.;]{0,50}\b(?:analytical models?|sql queries|data dashboards?)\b', desc))
+        support = (re.search(r'\b(?:it support|technical support|systems administrator)\b', title)
+                   and re.search(r'\b(?:troubleshoot|configure|administer)\w*\b[^.;]{0,60}\b(?:linux servers?|network connectivity|active directory)\b', desc))
+        research = ('student researcher' in title and 'computer science' in desc
+                    and 'programming languages' in desc and 'research to develop solutions' in desc)
+        if systems or analytics or support or research:
+            return Decision(True, "technical student assignment with supporting skills")
     # Innovation programmes sometimes name the deliverable a prototype rather
     # than software. Require a developer role AND concrete software skill areas.
     prototype_developer = (
@@ -201,3 +216,11 @@ def _mitacs_evidence(title, description):
     if len(tools) >= 3 and re.search(r'programming|coding|development|computational', expertise):
         return ', '.join(sorted(tools))
     return ''
+
+
+def unrelated_summary(title):
+    """Narrow exclusions for nontechnical jobs observed on curated tech lists."""
+    title = text(title)
+    return bool(re.search(r'\b(?:sales intern|content intern|indigenous relations)\b', title)
+                and not re.search(TECH_ROLE, title)
+                and not re.search(r'\b(?:analytics|automation|it support|programming|developer)\b', title))

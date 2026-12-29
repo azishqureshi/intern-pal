@@ -64,10 +64,15 @@ def is_age_zero(age_text: Optional[str]) -> bool:
 def parse_age_days(age_text: Optional[str]) -> Optional[int]:
     if not age_text:
         return None
-    m = re.search(r"\b(\d+)\s*d\b|\b(\d+)\s*days?\b", age_text.lower())
+    value = age_text.strip().lower()
+    if value in ('today', 'just now'):
+        return 0
+    if value == 'yesterday':
+        return 1
+    m = re.fullmatch(r"(\d+)\s*(?:d|days?)(?: ago)?", value)
     if not m:
         return None
-    value = m.group(1) or m.group(2)
+    value = m.group(1)
     try:
         return int(value)
     except ValueError:
@@ -75,6 +80,10 @@ def parse_age_days(age_text: Optional[str]) -> Optional[int]:
 
 
 def is_age_within_days(age_text: Optional[str], max_days: int) -> bool:
+    match = re.fullmatch(r'(\d+)\s*(h|hr|hrs|hours?|m|min|mins|minutes?)(?: ago)?', (age_text or '').strip(), re.I)
+    if match:
+        minutes = int(match[1]) * (60 if match[2].lower().startswith('h') else 1)
+        return minutes <= max_days * 1440
     age_days = parse_age_days(age_text)
     if age_days is None:
         return False
@@ -100,7 +109,7 @@ def send_discord_webhook(
     }
     headers = {"Content-Type": "application/json"}
     for attempt in range(4):
-        r = requests.post(webhook_url, params={"wait": "true"}, json=payload, headers=headers, timeout=10)
+        r = requests.post(webhook_url, params={"wait": "true"}, json=payload, headers=headers, timeout=10, allow_redirects=False)
         if r.status_code == 429 and attempt < 3:
             try:
                 delay = float(r.json()['retry_after'])
@@ -110,4 +119,6 @@ def send_discord_webhook(
                 time.sleep(delay + 0.1)
                 continue
         r.raise_for_status()
+        if isinstance(r.status_code, int) and r.status_code not in (200, 204):
+            raise requests.HTTPError('Unexpected webhook acknowledgement', response=r)
         return

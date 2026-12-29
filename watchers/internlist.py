@@ -35,6 +35,10 @@ def software_role(title, qualifications):
                  r'full.stack|back.end|front.end|cybersecurity|browser security|'
                  r'machine learning|data scien(?:ce|tist)|data engineer(?:ing)?)\b', title):
         return True
+    if re.search(r'\b(?:data analytics engineering|penetration testing|it systems|workflow automation)\b', title):
+        return bool(re.search(SKILLS, qualifications))
+    if re.search(r'\bqa\b', title) and re.search(r'\b(?:software qa|automated tests?|selenium|identifying bugs)\b', qualifications):
+        return True
     # AI/robotics and ambiguous engineering titles need programming evidence.
     if re.search(r'\b(?:ai|artificial intelligence|robotics)\b', title):
         return bool(re.search(SKILLS, qualifications))
@@ -138,7 +142,7 @@ def fetch_postings(session=None):
         if offset >= total:
             if offset != total:
                 raise ValueError('Intern List rows do not match its total count')
-            LOG.info('internlist: reviewed %d Canadian SWE category records; returned %d',
-                     len(seen), len(postings))
+            LOG.info('internlist: reviewed=%d rejected=%d returned=%d',
+                     len(seen), len(seen) - len(postings), len(postings))
             return postings
     raise ValueError('Intern List pagination limit exceeded')

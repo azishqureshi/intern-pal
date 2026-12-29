@@ -32,6 +32,7 @@ def _projects(session):
         rows = soup.select('.views-row h2.title a[href]')
         if not rows:
             raise ValueError('Mitacs project list missing')
+        before = len(seen)
         for link in rows:
             if not re.fullmatch(r'/(?:en/)?opportunity/\d+/view', link['href']):
                 raise ValueError('Unexpected Mitacs project link')
@@ -40,6 +41,8 @@ def _projects(session):
                 seen.add(url)
                 summary = link.find_parent(class_='views-row').get_text(' ', strip=True)
                 yield url, hashlib.sha256(summary.encode()).hexdigest()
+        if len(seen) == before:
+            raise ValueError('Mitacs repeated listing contents')
         more = soup.select_one('.pager-next a[href]')
         page = urljoin(page, more['href']) if more else None
         if page and not page.startswith(PAGE + '?'):
@@ -135,6 +138,8 @@ def fetch_postings(session=None, cache_path=CACHE):
         else:
             missing.append(url)
 
+    logging.info('mitacs: projects=%d cache_hits=%d misses=%d', len(listings), len(current), len(missing))
+
     def detail(url):
         # Skip Drupal's language redirect without changing the posting URL.
         response = session.get(url.replace('/opportunity/', '/en/opportunity/'), timeout=25)
@@ -165,10 +170,16 @@ def fetch_postings(session=None, cache_path=CACHE):
                 for url, result in zip(batch, pool.map(detail, batch)):
                     if result:
                         projects[url], current[url] = result
+    except Exception:
+        # Preserve unvisited cached entries if a refreshed detail fails.
+        current = {**cache, **current}
+        raise
     finally:
         if current != cache:
             try:
                 _save(cache_path, current)
             except OSError as error:
                 logging.warning('mitacs: cache write failed: %s', error)
-    return [projects[url] for url in listings if url in projects and classify(projects[url]).accepted]
+    accepted = [projects[url] for url in listings if url in projects and classify(projects[url]).accepted]
+    logging.info('mitacs: inactive=%d rejected=%d', len(listings)-len(projects), len(projects)-len(accepted))
+    return accepted

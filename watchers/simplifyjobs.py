@@ -4,10 +4,11 @@ from typing import Dict, List, Optional
 import requests
 from bs4 import BeautifulSoup
 
+from filtering import canadian_location
 from models import Posting
-from utils import location_is_canada, normalize_url, strip_html_tags
+from utils import normalize_url, strip_html_tags
 
-RAW_README_URL = "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md"
+RAW_README_URL = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
 SUBROW_MARKER = "\u21b3"
 
 
@@ -15,27 +16,6 @@ def fetch_readme_raw(url: str = RAW_README_URL, timeout: int = 15) -> str:
     r = requests.get(url, timeout=timeout)
     r.raise_for_status()
     return r.text
-
-
-def find_section_markdown(md: str, section_heading_keywords: List[str]) -> Optional[str]:
-    lines = md.splitlines()
-    start_idx = None
-    for i, line in enumerate(lines):
-        for kw in section_heading_keywords:
-            if kw.lower() in line.lower():
-                start_idx = i
-                break
-        if start_idx is not None:
-            break
-    if start_idx is None:
-        return None
-    for j in range(start_idx + 1, len(lines)):
-        if lines[j].startswith("#"):
-            end_idx = j
-            break
-    else:
-        end_idx = len(lines)
-    return "\n".join(lines[start_idx:end_idx])
 
 
 def extract_first_markdown_table(section_md: str) -> Optional[List[str]]:
@@ -133,6 +113,9 @@ def extract_link_from_cell(cell_text_or_html: str) -> Optional[str]:
     except Exception:
         pass
 
+    m = re.fullmatch(r"\[.*\]\((https?://\S+)\)", cell_text_or_html.strip())
+    if m:
+        return normalize_url(m[1])
     m = re.search(r"\[.*?\]\((https?://[^\s)]+)\)", cell_text_or_html)
     if m:
         return normalize_url(m.group(1))
@@ -150,38 +133,38 @@ def extract_link_from_cell(cell_text_or_html: str) -> Optional[str]:
 
 def fetch_postings() -> List[Posting]:
     md = fetch_readme_raw(RAW_README_URL)
-    section = find_section_markdown(md, ["Software Engineering Internship Roles", "Software Engineering"])
-    if not section:
-        print("simplifyjobs: section not found")
-        return []
+    # Anchor headings, not the table of contents. Large sections are split
+    # into multiple tables around GitHub's preview cutoff.
+    sections = re.split(r'(?m)^##\s+', md)[1:]
+    selected = [section for section in sections if re.match(
+        r'[^\w\n]*(?:Software Engineering|Data Science, AI & Machine Learning|Hardware Engineering) Internship Roles', section)]
+    if not any('Software Engineering Internship Roles' in s.splitlines()[0] for s in selected):
+        raise ValueError('Simplify internship sections missing')
+    postings = []
+    for section in selected:
+        tables = re.findall(r'<table\b[^>]*>.*?</table>', section, re.I | re.S)
+        groups = [parse_html_table(table) for table in tables]
+        if not groups:
+            groups = [parse_markdown_table(extract_first_markdown_table(section) or [])]
+        for rows in groups:
+            if not rows:
+                raise ValueError('Simplify listing table missing or empty')
+            jobs = _postings(rows)
+            if 'Software Engineering Internship Roles' not in section.splitlines()[0]:
+                # These additional tables also contain unrelated business roles.
+                jobs = [p for p in jobs if re.search(
+                    r'\b(?:software|embedded|firmware|robotics|fpga|asic|machine learning|deep learning|'
+                    r'data (?:science|scientist|analy\w*|engineer\w*|developer)|computer vision|'
+                    r'cybersecurity|devops|test automation|ai engineer\w*|it support)\b', p.title, re.I)]
+            postings.extend(jobs)
+    return postings
 
-    table_lines = extract_first_markdown_table(section)
-    rows = []
-    if table_lines:
-        print(f"simplifyjobs: markdown table lines={len(table_lines)}")
-        rows = parse_markdown_table(table_lines)
-    else:
-        html_rows = parse_html_table(section)
-        if html_rows:
-            print(f"simplifyjobs: html table rows={len(html_rows)}")
-            rows = html_rows
-        else:
-            m = re.search(r"(<table[\s\S]*?</table>)", md, re.IGNORECASE)
-            if m:
-                parsed_any = parse_html_table(m.group(1))
-                if parsed_any:
-                    print(f"simplifyjobs: html table fallback rows={len(parsed_any)}")
-                    rows = parsed_any
 
-    if not rows:
-        print("simplifyjobs: no rows parsed")
-        return []
-
+def _postings(rows):
     normalized_rows = build_normalized_rows(rows)
 
     headers = list(normalized_rows[0].keys())
     human_headers = [h for h in headers if not h.endswith("_raw")]
-    print(f"simplifyjobs: headers={human_headers}")
 
     application_header = next((h for h in human_headers if "apply" in h.lower() or "application" in h.lower()), None)
     location_header = next((h for h in human_headers if "location" in h.lower()), None)
@@ -189,15 +172,11 @@ def fetch_postings() -> List[Posting]:
     role_header = next((h for h in human_headers if "role" in h.lower() or "position" in h.lower()), human_headers[1] if len(human_headers) > 1 else "Role")
     age_header = next((h for h in human_headers if "age" in h.lower()), None)
 
+    if not application_header or not location_header or not age_header:
+        raise ValueError('Simplify application, age or location column missing')
     postings: List[Posting] = []
     previous_company = None
-    total_rows = 0
-    canada_rows = 0
-    sample_non_canada = []
-    sample_ages = []
-
     for item in normalized_rows:
-        total_rows += 1
         location = item.get(location_header, "")
         age = item.get(age_header, "")
 
@@ -211,16 +190,11 @@ def fetch_postings() -> List[Posting]:
         if company_text_stripped and company_text_stripped != SUBROW_MARKER:
             previous_company = company_text_stripped
 
-        if not location_is_canada(location):
-            if len(sample_non_canada) < 3:
-                sample_non_canada.append(strip_html_tags(location))
+        if not canadian_location(location):
             continue
-        canada_rows += 1
-        if len(sample_ages) < 3:
-            sample_ages.append(strip_html_tags(age))
 
         # A closed/missing link must never inherit another role's application.
-        if not current_link:
+        if not current_link or '🔒' in app_raw_val or re.search(r'\bclosed\b', item.get(application_header, ''), re.I):
             continue
 
         company_display = previous_company if company_text_stripped == SUBROW_MARKER and previous_company else company_text_stripped
@@ -240,10 +214,4 @@ def fetch_postings() -> List[Posting]:
             )
         )
 
-    print(f"simplifyjobs: matched postings={len(postings)}")
-    print(f"simplifyjobs: total rows={total_rows} canada rows={canada_rows}")
-    if sample_non_canada:
-        print(f"simplifyjobs: sample non-canada locations={sample_non_canada}")
-    if sample_ages:
-        print(f"simplifyjobs: sample ages={sample_ages}")
     return postings

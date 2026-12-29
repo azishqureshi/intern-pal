@@ -29,6 +29,12 @@ def retry_after(response):
         return 0
 
 
+class ScanResults(list):
+    partial = False
+    fallback = False
+    unavailable = False
+
+
 class Client:
     """Serialize requests and share a retry budget across all pages of a feed."""
     def __init__(self, name, retries=2, cooldowns=None):
@@ -57,8 +63,8 @@ class Client:
                     raise
                 wait = retry_after(error.response)
                 limited = error.response is not None and error.response.status_code == 429
-                if not self.retries or wait > 20:
-                    if limited or wait:
+                if not self.retries or wait > 20 or (limited and not wait):
+                    if limited or wait or isinstance(error, requests.Timeout):
                         self.cooldowns[self.name] = time.time() + max(wait, 300)
                     raise
                 self.retries -= 1

@@ -30,14 +30,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository (enable push)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
           ref: ${{ github.event.repository.default_branch }}
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -47,11 +47,13 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run offline regression tests
+        env:
+          INTERN_PAL_OFFLINE_TESTS: "1"
         run: python -m unittest discover -s tests -v
 
       - name: Restore Mitacs project descriptions
         continue-on-error: true
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .mitacs-cache.json
           key: mitacs-v1-${{ github.run_id }}-${{ github.run_attempt }}
@@ -59,7 +61,7 @@ jobs:
 
       - name: Restore bank posting details and cooldowns
         continue-on-error: true
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .bank-cache
           key: bank-details-v1-${{ github.run_id }}-${{ github.run_attempt }}
@@ -69,7 +71,7 @@ jobs:
         id: scan
         env:
           DISCORD_WEBHOOK_GENERAL: ${{ secrets.DISCORD_WEBHOOK_GENERAL }}
-          MAX_AGE_DAYS_GENERAL: "0"
+          MAX_AGE_DAYS_GENERAL: "2"
           INTERNLIST_MAX_AGE_HOURS: "48"
         run: |
           echo "before=${{ hashFiles('.mitacs-cache.json') }}" >> "$GITHUB_OUTPUT"
@@ -79,7 +81,7 @@ jobs:
       - name: Save changed bank posting details and cooldowns
         if: always() && hashFiles('.bank-cache/*.json') != '' && hashFiles('.bank-cache/*.json') != steps.scan.outputs.banks
         continue-on-error: true
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .bank-cache
           key: bank-details-v1-${{ github.run_id }}-${{ github.run_attempt }}
@@ -87,7 +89,7 @@ jobs:
       - name: Save updated Mitacs project descriptions
         if: always() && hashFiles('.mitacs-cache.json') != '' && hashFiles('.mitacs-cache.json') != steps.scan.outputs.before
         continue-on-error: true
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .mitacs-cache.json
           key: mitacs-v1-${{ github.run_id }}-${{ github.run_attempt }}
@@ -115,7 +117,7 @@ jobs:
           fi
       - name: Preserve recovery copy of notification history
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: notification-state-${{ github.run_id }}
           path: state.json

@@ -5,7 +5,7 @@ Read all rows for stable history; notification eligibility uses the Posted date.
 """
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 import logging
 import re
 from urllib.parse import urljoin, urlsplit
@@ -13,6 +13,7 @@ from urllib.parse import urljoin, urlsplit
 import requests
 
 from filtering import canadian_location, extract_term
+from freshness import recent
 from models import Posting
 from tracking import canonical_url
 from utils import strip_html_tags
@@ -25,19 +26,7 @@ LOG = logging.getLogger(__name__)
 
 
 def is_recent(posting, max_age_days=0, now=None):
-    """Match Simplify's day-based cutoff using the list's date, not discovery.
-
-    The board supplies no time or timezone; compare calendar dates in UTC.
-    Unknown, malformed and future dates fail closed.
-    """
-    try:
-        posted = date.fromisoformat(posting.posted_at or '')
-        if max_age_days is None or max_age_days < 0:
-            return False
-    except (ValueError, TypeError):
-        return False
-    today = (now or datetime.now(timezone.utc)).astimezone(timezone.utc).date()
-    return 0 <= (today - posted).days <= max_age_days
+    return recent(posting.posted_at, max_age_days, now or datetime.now(timezone.utc))
 
 
 def _cells(line):
@@ -64,6 +53,8 @@ def parse_readme(markdown):
     postings, previous_company, rows = [], None, 0
     for line in lines[start + 2:]:
         if not line.strip():
+            continue
+        if rows and line.lstrip().startswith(('#', '<!--', '---', 'Listings can close')):
             break
         if not line.lstrip().startswith("|") or not line.rstrip().endswith("|"):
             raise ValueError("Canadian Internship List table is truncated or malformed")
@@ -97,7 +88,7 @@ def parse_readme(markdown):
             except ValueError:
                 LOG.warning("canadianlist: unrecognized posting date %r", posted)
         postings.append(Posting("canadianlist", company, title, location, None,
-                                canonical_url(url), None, posted_at,
+                                canonical_url(url, delivery=True), None, posted_at,
                                 term=extract_term(title)))
     if not rows:
         raise ValueError("Canadian Internship List table unexpectedly empty")
@@ -125,7 +116,7 @@ def _resolve_application(url):
                 response.close()
             if urlsplit(url).scheme not in ("http", "https"):
                 raise ValueError("Application redirect is not an HTTP URL")
-        return canonical_url(url) or None
+        return canonical_url(url, delivery=True) or None
     except ValueError:
         return None
 
@@ -145,7 +136,7 @@ def fetch_postings(session=None):
     results, seen = [], set()
     for posting in postings:
         url = resolved[posting.url]
-        key = (posting.company, url)
+        key = (posting.company, canonical_url(url))
         if url and key not in seen:
             results.append(replace(posting, url=url))
             seen.add(key)

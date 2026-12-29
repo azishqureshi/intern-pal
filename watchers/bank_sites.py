@@ -64,6 +64,6 @@ def detail(html, summary):
         'location': job['location'], 'country': {'descriptor': job['country']},
         'additionalLocations': [loc for loc in summary['multi_location'] if loc != job['location']],
         'jobDescription': job['description'], 'workerSubType': job.get('jobType') or job['type'],
-        'startDate': job['postedDate'][:10],
+        'startDate': job['postedDate'],
         'endDate': job.get('postingEndDate') or job.get('endDate') or '9999',
     }}

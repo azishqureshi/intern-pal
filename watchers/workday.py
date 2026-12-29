@@ -2,7 +2,6 @@
 import logging
 import re
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
 from collections import Counter
 from typing import Dict, Tuple
 from urllib.parse import unquote, urlparse
@@ -10,9 +9,10 @@ from urllib.parse import unquote, urlparse
 import requests
 
 from filtering import classify, extract_term, text
+from freshness import expired
 from models import Posting
 from watchers import bank_sites
-from watchers.availability import Client, temporary
+from watchers.availability import Client, ScanResults, temporary
 from watchers.bank_cache import BankCache, DIRECTORY
 
 LOG = logging.getLogger(__name__)
@@ -42,7 +42,7 @@ def from_detail(board, data):
         raise ValueError("Workday detail missing jobPostingInfo/jobReqId")
     if info.get("canApply") is False or info.get("posted") is False:
         return None
-    if info.get("endDate", "9999")[:10] < datetime.now(timezone.utc).date().isoformat():
+    if info.get("endDate") != "9999" and expired(info.get("endDate")):
         return None
     url = info.get("externalUrl", "")
     if urlparse(url).netloc != urlparse(board.base).netloc or not re.search(r"/(?:job|details)/", url):
@@ -112,11 +112,6 @@ def _listings(board, read):
             raise ValueError(f"{board.source}: Workday pagination limit exceeded")
 
 
-class BoardResults(list):
-    """Keep verified results when a feed became unavailable partway through."""
-    partial = False
-
-
 def _scan(board, session, client, cache, accepted, alternate):
     def read(url, **kwargs):
         return client.read(session.get if alternate else session.post, url, **kwargs)
@@ -126,6 +121,9 @@ def _scan(board, session, client, cache, accepted, alternate):
     rejected = Counter()
     try:
         for url, item in listings(board, read):
+            if item.get('canApply') is False or item.get('posted') is False:
+                cache.entries.pop(url, None)
+                continue
             data = cache.get(url, item)
             cached = data is not None
             if not cached:
@@ -165,20 +163,23 @@ def fetch_board(board, session=None, cache_dir=None):
         cache_dir = cache_dir or DIRECTORY
     cache = BankCache(cache_dir, board.source)
     accepted = {}
-    results = BoardResults()
+    results = ScanResults()
     try:
         for alternate in ([False, True] if board.source in ('rbc', 'bmo') else [False]):
             name = board.source + (' careers' if alternate else ' Workday')
             client = Client(name, cooldowns=cache.cooldowns)
             try:
                 _scan(board, session, client, cache, accepted, alternate)
+                results.fallback = alternate
                 break
             except requests.RequestException as error:
                 if not temporary(error):
                     raise
                 results.partial = True
-                LOG.warning('%s unavailable (%s). Scan incomplete.', name, error)
+                status = error.response.status_code if error.response is not None else type(error).__name__
+                LOG.warning('%s unavailable (%s). Scan incomplete.', name, status)
     finally:
         cache.save()
+    results.unavailable = results.partial and not results.fallback and not accepted
     results.extend(accepted.values())
     return results

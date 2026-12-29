@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 
 from filtering import classify, extract_term
 from models import Posting
+from watchers.availability import ScanResults
 
 BASE = 'https://www.google.com/about/careers/applications/'
 SEARCH = BASE + 'jobs/results/'
@@ -42,7 +43,8 @@ def parse_detail(html, url):
 
 def fetch_postings(session=None):
     session = session or requests.Session()
-    postings, seen = [], set()
+    postings, seen = ScanResults(), set()
+    rejected = 0
     for page in range(1, 51):
         response = session.get(SEARCH, params={'location': 'Canada', 'employment_type': 'INTERN', 'page': page}, timeout=25)
         response.raise_for_status()
@@ -50,13 +52,13 @@ def fetch_postings(session=None):
         count = re.search(r'Showing\s+(\d+)\s+to\s+(\d+)\s+of\s+([\d,]+)\s+rows', soup.get_text(' ', strip=True))
         if not count:
             # Only an explicit empty-result message is evidence of no jobs.
-            if 'No jobs matched your search' in soup.get_text(' ', strip=True):
+            if page == 1 and 'No jobs matched your search' in soup.get_text(' ', strip=True):
                 return []
             raise ValueError('Google search result count missing')
-        _, end, total = [int(x.replace(',', '')) for x in count.groups()]
+        start, end, total = [int(x.replace(',', '')) for x in count.groups()]
         urls = {urljoin(BASE, a['href']).split('?')[0] for a in soup.select('a[href]')
                 if JOB_PATH.search('/' + a['href'].lstrip('./'))}
-        if not urls or urls <= seen:
+        if start != len(seen) + 1 or len(urls - seen) != end - start + 1 or not urls:
             raise ValueError('Google incomplete/repeated page')
         for url in sorted(urls - seen):
             if urlsplit(url).netloc != 'www.google.com':
@@ -70,9 +72,13 @@ def fetch_postings(session=None):
                 p = parse_detail(detail.text, url)
                 if classify(p).accepted:
                     postings.append(p)
+                else:
+                    rejected += 1
             except (requests.RequestException, ValueError):
+                postings.partial = True
                 logging.warning('google: detail unavailable (scan incomplete): %s', url)
         seen.update(urls)
         if end >= total:
+            logging.info('google: listed=%d rejected_or_expired=%d', len(seen), rejected)
             return postings
     raise ValueError('Google pagination limit exceeded')

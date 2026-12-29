@@ -1,5 +1,4 @@
 """Canadian technology summer roles, including those folded under 'more'."""
-from datetime import datetime, timezone
 import re
 from urllib.parse import urljoin
 
@@ -7,6 +6,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from filtering import canadian_location, extract_term
+from freshness import expired
 from models import Posting
 
 PAGE = 'https://www.the-inroad.com/summer-internships/technology/canada'
@@ -33,13 +33,12 @@ def fetch_postings(session=None):
     jobs = data['jobs']
     if len(jobs) != data['counts_by_country']['CA']:
         raise ValueError('Incomplete Inroad Canada feed')
-    today = datetime.now(timezone.utc).date().isoformat()
     postings = []
     for job in jobs:
         if (job['country'] != 'CA' or job['division'] != 'Tech'
                 or job['programme_type'] != 'Summer Internship'
                 or job['company'].casefold() not in companies or job['retired_on']
-                or (job['closing_date'] and job['closing_date'][:10] <= today)):
+                or expired(job['closing_date'])):
             continue
         link = job['apply_url']
         if not link or not link.startswith(('/apply/', 'https://', 'http://')):

@@ -24,11 +24,13 @@ def parse_readme(markdown):
         raise ValueError('Canadian Tech table separator changed')
 
     postings, company = [], None
+    rows = 0
     for line in lines:
         if '<!-- END:INTERNSHIPS_TABLE -->' in line:
             break
         if not line.strip():
             continue
+        rows += 1
         employer, role, place, button, date = _cells(line)
         name, title, location = map(_plain, (employer, role, place))
         if name != '↳':
@@ -50,6 +52,8 @@ def parse_readme(markdown):
             posted = None
         postings.append(Posting('canadiantech', company, title, location, None,
                                 url, None, posted, term=extract_term(title)))
+    if not rows:
+        raise ValueError("Canadian Tech table unexpectedly empty")
     return postings
 
 

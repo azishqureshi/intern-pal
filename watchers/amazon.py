@@ -1,5 +1,6 @@
 """Amazon's public search JSON includes full descriptions and qualifications."""
 from urllib.parse import urljoin
+import logging
 
 import requests
 
@@ -55,5 +56,8 @@ def fetch_postings(session=None):
         seen.update(ids)
         offset += len(jobs)
         if offset >= data['hits']:
+            if len(seen) < data['hits']:
+                raise ValueError('Amazon overlapping pages left gaps')
+            logging.info('amazon: reviewed=%d rejected=%d', len(seen), len(seen)-len(postings))
             return postings
     raise ValueError('Amazon pagination limit exceeded')
