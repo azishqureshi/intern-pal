@@ -32186,6 +32186,25 @@
       "first_observed_at": "2026-12-30T18:02:21.533124+00:00",
       "sent_at": "2026-12-30T18:02:23.761282+00:00",
       "sent_source": "internlist"
+    },
+    {
+      "company": "bmo",
+      "ids": [
+        "r260035196"
+      ],
+      "urls": [
+        "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196",
+        "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ],
+      "first_observed_at": "2026-12-30T22:02:04.139648+00:00",
+      "sent_at": "2026-12-30T22:02:05.806613+00:00",
+      "sent_source": "canadianlist"
     }
   ],
   "_version": 2,
