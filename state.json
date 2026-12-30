@@ -32132,6 +32132,28 @@
       "first_observed_at": "2026-12-29T22:02:22.176709+00:00",
       "sent_at": "2026-12-29T22:02:25.139702+00:00",
       "sent_source": "canadianlist"
+    },
+    {
+      "company": "oxford properties",
+      "ids": [],
+      "urls": [
+        "https://www.the-inroad.com/apply/89829"
+      ],
+      "signatures": [
+        [
+          "intern analyst technology strategy innovation 4 months",
+          "toronto on",
+          "2027-summer"
+        ]
+      ],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "inroad"
+      ],
+      "first_observed_at": "2026-12-30T01:02:18.345517+00:00",
+      "sent_at": "2026-12-30T01:02:20.343441+00:00",
+      "sent_source": "inroad"
     }
   ],
   "_version": 2,
