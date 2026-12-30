@@ -32154,6 +32154,38 @@
       "first_observed_at": "2026-12-30T01:02:18.345517+00:00",
       "sent_at": "2026-12-30T01:02:20.343441+00:00",
       "sent_source": "inroad"
+    },
+    {
+      "company": "ig gestion de patrimoine",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b3536ec23c9935090aeb981"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-30T18:02:21.533124+00:00",
+      "sent_at": "2026-12-30T18:02:23.455996+00:00",
+      "sent_source": "internlist"
+    },
+    {
+      "company": "ig gestion de patrimoine",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b3536e523c9935090aeb97d"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-30T18:02:21.533124+00:00",
+      "sent_at": "2026-12-30T18:02:23.761282+00:00",
+      "sent_source": "internlist"
     }
   ],
   "_version": 2,
