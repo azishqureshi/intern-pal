@@ -32295,6 +32295,20 @@
         "canadianlist"
       ],
       "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
+    },
+    {
+      "company": "confidential",
+      "ids": [],
+      "urls": [
+        "https://jobright.ai/jobs/info/6b229e6493b485be5433f23a"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "internlist"
+      ],
+      "first_observed_at": "2026-12-31T10:45:29.700080+00:00"
     }
   ],
   "_version": 2,
