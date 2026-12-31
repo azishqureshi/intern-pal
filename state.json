@@ -32216,7 +32216,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
     },
@@ -32230,7 +32231,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
     },
@@ -32244,7 +32246,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
     },
@@ -32258,7 +32261,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
     },
@@ -32272,7 +32276,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
     },
@@ -32286,7 +32291,8 @@
       "status": "discovered",
       "channel": "",
       "sources": [
-        "simplifyjobs"
+        "simplifyjobs",
+        "canadianlist"
       ],
       "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
     }
