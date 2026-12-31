@@ -32384,6 +32384,22 @@
         "inroad"
       ],
       "first_observed_at": "2026-12-31T13:02:24.166837+00:00"
+    },
+    {
+      "company": "cnh industrial",
+      "ids": [],
+      "urls": [
+        "https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055?ats=successfactors"
+      ],
+      "signatures": [],
+      "status": "sent",
+      "channel": "general",
+      "sources": [
+        "canadianlist"
+      ],
+      "first_observed_at": "2026-12-31T22:01:53.081520+00:00",
+      "sent_at": "2026-12-31T22:01:54.654376+00:00",
+      "sent_source": "canadianlist"
     }
   ],
   "_version": 2,
