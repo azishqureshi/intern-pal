@@ -32205,6 +32205,90 @@
       "first_observed_at": "2026-12-30T22:02:04.139648+00:00",
       "sent_at": "2026-12-30T22:02:05.806613+00:00",
       "sent_source": "canadianlist"
+    },
+    {
+      "company": "activision blizzard",
+      "ids": [],
+      "urls": [
+        "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
+    },
+    {
+      "company": "activision blizzard",
+      "ids": [],
+      "urls": [
+        "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
+    },
+    {
+      "company": "activision blizzard",
+      "ids": [],
+      "urls": [
+        "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
+    },
+    {
+      "company": "activision blizzard",
+      "ids": [],
+      "urls": [
+        "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
+    },
+    {
+      "company": "activision blizzard",
+      "ids": [],
+      "urls": [
+        "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
+    },
+    {
+      "company": "activision blizzard",
+      "ids": [],
+      "urls": [
+        "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406"
+      ],
+      "signatures": [],
+      "status": "discovered",
+      "channel": "",
+      "sources": [
+        "simplifyjobs"
+      ],
+      "first_observed_at": "2026-12-31T01:02:02.922987+00:00"
     }
   ],
   "_version": 2,
