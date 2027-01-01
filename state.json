@@ -28899,13 +28899,15 @@
           "2027-summer"
         ]
       ],
-      "status": "seen",
-      "channel": "",
+      "status": "sent",
+      "channel": "general",
       "sources": [
         "inroad",
         "internlist"
       ],
-      "inroad_opening": "2026-12-11"
+      "inroad_opening": "2026-12-11",
+      "sent_at": "2027-01-01T12:02:00.010165+00:00",
+      "sent_source": "internlist"
     },
     {
       "company": "hewlett packard enterprise",
